@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-03",
+  "source": "DeFiLlama /api/protocols + CoinGecko /coins/markets, refreshed 2026-12-03 ~23:00 WIB (defect #6 re-fetch)",
+  "is_fixture": false,
+  "input": "data/snapshot.json",
+  "protocols": 49,
+  "watchlist": 16,
+  "board_size": 17,
+  "early_size": 8,
+  "live_size": 22,
+  "heldout": {
+    "peers": 42,
+    "loo_n": 42,
+    "wf_n": 14,
+    "loo_miss": 4.1221879433766695,
+    "walkforward_miss": 2.6259868798990174,
+    "flat_loo": 5.7574655681671185,
+    "flat_wf": 10.17550286474599,
+    "strong": true,
+    "terms": [
+      {
+        "term": "flat median multiple",
+        "loo_miss": 5.7574655681671185,
+        "wf_miss": 10.17550286474599,
+        "kept": true
+      },
+      {
+        "term": "size curve, ln TVL",
+        "loo_miss": 5.495713615214074,
+        "wf_miss": 3.931851854623943,
+        "kept": true
+      },
+      {
+        "term": "7-day TVL growth",
+        "loo_miss": 5.255646108734224,
+        "wf_miss": 3.3493133632842045,
+        "kept": true
+      },
+      {
+        "term": "category effect, ridge",
+        "loo_miss": 4.445139209698494,
+        "wf_miss": 2.8502163695366196,
+        "kept": true
+      },
+      {
+        "term": "age, years listed",
+        "loo_miss": 4.12218794337668,
+        "wf_miss": 2.625986879899001,
+        "kept": true
+      },
+      {
+        "term": "chain count, ln",
+        "loo_miss": 4.955394394021964,
+        "wf_miss": 5.367376021828523,
+        "kept": false
+      }
+    ],
+    "note": "42 tokenised peers"
+  },
+  "odds": {
+    "brier": 0.2182,
+    "base_brier": 0.2445,
+    "brier_loo": 0.2412,
+    "peers": 47,
+    "launched": 20,
+    "base_rate": 0.4255
+  },
+  "range_honesty": {
+    "p25_75_loo": 0.4762,
+    "p25_75_wf": 0.4286,
+    "p10_90_loo": 0.7619,
+    "p10_90_wf": 0.7143,
+    "loo_n": 42,
+    "wf_n": 14,
+    "note": "42 tokenised peers"
+  },
+  "bootstrap": {
+    "refits": 200,
+    "seed": 20261203
+  },
+  "verdict_counts": {
+    "farm": 4,
+    "marginal": 13,
+    "skip": 0
+  },
+  "board_checksum": "96786fb753313b7a4b85004b8b1bb9934ca1a63b910dc372f3bfa81022b4e07d",
+  "name_blind": {
+    "seed": 20261127,
+    "rows": 17,
+    "values_unchanged": 17,
+    "values_changed": 0
+  }
+}
