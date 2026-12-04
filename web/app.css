@@ -90,6 +90,11 @@ a { color: var(--info); }
 .brand { display: flex; align-items: center; gap: var(--step-3); }
 .mark { width: 28px; height: 28px; border-radius: 8px; flex: none; display: block; }
 .brand-name { font-family: "Anallop", "Variels", Georgia, serif; font-size: 24px; line-height: 1; color: var(--ink); }
+/* The detail panel reuses .brand-name for its "#N of 17 by implied value ·
+   rank N–N across 200 bootstrap refits" heading, which is full of digits.
+   Anallop has no usable digit glyphs (it renders tofu boxes), so headings
+   with numbers use the display font instead — Variels covers digits. */
+.detail-head .brand-name { font-family: var(--font-display); font-size: 20px; line-height: 1.25; }
 .top-meta { display: flex; flex-wrap: wrap; gap: var(--step-3); justify-content: flex-end; color: var(--muted); font-size: 13px; align-items: center; }
 .top-meta span { white-space: nowrap; }
 .mode-toggle {
