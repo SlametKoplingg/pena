@@ -289,7 +289,7 @@
       onclick: function () { state.mode = state.mode === 'pro' ? 'simple' : 'pro'; writeHash(); render(); }
     });
     return el('header', { class: 'top' },
-      el('div', { class: 'brand' }, el('span', { class: 'mark' }), el('span', { class: 'brand-name', text: 'Pena' })),
+      el('div', { class: 'brand' }, el('img', { class: 'mark', src: 'logo-s.png', alt: 'Pena logo' }), el('span', { class: 'brand-name', text: 'Pena' })),
       el('div', { class: 'top-meta' },
         el('span', { text: 'Snapshot ' + DATA.as_of }),
         el('span', { text: DATA.snapshot || 'DeFiLlama protocol index' }),

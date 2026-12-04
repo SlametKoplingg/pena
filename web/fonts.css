@@ -36,3 +36,24 @@
   font-style: normal;
   font-display: swap;
 }
+
+/* ============================================================================
+   Wordmark font: "Anallop" by Marvadesign (dafont.com).
+   Used ONLY for the "Pena" wordmark in the header (.brand-name in app.css),
+   to match the intro video (video/src uses the same font). Headings stay on
+   Variels; body and numbers stay on the system stacks.
+
+   LICENSE (checked 4 Des 2026, recorded here + fonts/Anallop-LICENSE.txt):
+   - dafont.com lists Anallop as "Free for personal use".
+   - User (4 Des ~08:29 WIB): "Aman kook gw sering pakek" — no licence
+     action taken. If the project is ever used commercially, buy the
+     commercial licence first and re-check this file.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Anallop";
+  src: url("fonts/Anallop.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
