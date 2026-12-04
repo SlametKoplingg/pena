@@ -4,11 +4,21 @@
 Reads a board of Solana perps protocols (board.json, produced by the
 model builder) and answers plain-English questions about it:
 
-  /start  - short intro
+  /start  - short intro + button menu (top / check / farm / board / help)
   /help   - list of commands
   /top    - today's top pick: name, verdict, profit per hour, one reason
   /check <name or slug> - verdict card for one protocol
   /farm <name or slug>  - full 10-step farm plan with cost + time per step
+
+Buttons are inline keyboards on the bot's own messages: tapping Top Pick,
+Check, Farm Plan, Board, Help, Docs or Refresh edits the same message,
+and the venue picker lists all ranked venues in a 2-column grid. The Web
+button is a URL button (opens https://pena-beta.vercel.app/ in the
+browser); Docs is a placeholder until the docs are written at the end
+with the video + pitch deck. Callback queries are answered
+(answerCallbackQuery) so the loading spinner goes away. Check/farm taps
+count against the same rate limit as the /check and /farm commands;
+top/help/board/docs/refresh/menu taps never count.
 
 Polling is raw getUpdates over HTTPS (long-poll 25 s), the same pattern
 proven by the agenttrueai bot (cortensor-hackathon/bot/bot.py): no
@@ -87,6 +97,7 @@ HELP_TEXT = (
     "/check <name> - verdict card for one place, e.g. /check drift\n"
     "/farm <name> - full 10-step plan, e.g. /farm jupiter-perps\n"
     "/help - this list\n\n"
+    "Tip: send /start for the button menu.\n\n"
     "Verdicts: FARM means worth doing, MARGINAL means only just worth it, "
     "SKIP means not worth it right now."
 )
@@ -97,6 +108,7 @@ START_TEXT = (
     "which ones are worth your time and which ones are not.\n\n"
     "Try /top to see today's best pick, or /check <name> for one place, "
     "for example /check drift.\n\n"
+    "Tap a button below, or type a command.\n\n"
     "Type /help to see everything I can do."
 )
 
@@ -121,6 +133,13 @@ NATIVE_TOKEN_TEXT = (
     "Try /top for today's best pre-token pick, or /check <venue name>, "
     "for example /check drift."
 )
+
+DOCS_TEXT = (
+    "Docs are still being written — check back soon. "
+    "For now, see the web or /help."
+)
+
+WEB_URL = "https://pena-beta.vercel.app/"
 
 def _is_native_token_query(query: str) -> bool:
     """True when the user asked about SOL / Solana itself (the native
@@ -313,6 +332,21 @@ def format_top(board: dict) -> str:
         "",
         f"See the full plan: /farm {top.get('slug', '')}",
     ]
+    return "\n".join(lines)[:MAX_MESSAGE]
+
+
+def format_board(board: dict) -> str:
+    """One line per ranked venue: rank, name, verdict. For the Board button."""
+    rows = board.get("rows", [])
+    if not rows:
+        return "The board is empty right now — please try again later."
+    lines = [f"Board — {len(rows)} places ranked by the model:", ""]
+    for row in rows:
+        lines.append(
+            f"{row.get('rank', '?')}. {row.get('name', '?')} — {verdict_line(row)}"
+        )
+    lines.append("")
+    lines.append("Tap Check in the menu for one place's verdict card.")
     return "\n".join(lines)[:MAX_MESSAGE]
 
 
@@ -533,6 +567,62 @@ def record_check(chat_id: int, now: float | None = None) -> None:
 
 # ---------------------------------------------------------------- Telegram API
 
+def main_menu_keyboard() -> dict:
+    """Main menu: 5 rows (1 / 2 / 2 / 2 / 1). The Web button is a URL
+    button (opens the site in the browser); the rest are callbacks."""
+    return {"inline_keyboard": [
+        [{"text": "🏆 Top Pick", "callback_data": "top"}],
+        [{"text": "🔍 Check", "callback_data": "check"},
+         {"text": "🌱 Farm Plan", "callback_data": "farm"}],
+        [{"text": "📋 Board", "callback_data": "board"},
+         {"text": "❓ Help", "callback_data": "help"}],
+        [{"text": "🌐 Web", "url": WEB_URL},
+         {"text": "📄 Docs", "callback_data": "docs"}],
+        [{"text": "🔄 Refresh", "callback_data": "refresh"}],
+    ]}
+
+
+def back_menu_keyboard() -> dict:
+    """Single 'back to menu' button under result messages."""
+    return {"inline_keyboard": [[
+        {"text": "⬅️ Menu", "callback_data": "menu"},
+    ]]}
+
+
+def venue_picker_keyboard(board: dict, mode: str) -> dict:
+    """2-column grid of every ranked venue, callback '<mode>:<slug>'.
+
+    mode is 'check' or 'farm'. Each button carries the verdict emoji so
+    the pick list already shows what is worth doing.
+    """
+    rows: list[list[dict]] = []
+    current: list[dict] = []
+    for row in board.get("rows", []):
+        emoji = VERDICT_EMOJI.get(str(row.get("verdict", "")).upper(), "")
+        name = str(row.get("name", "?"))
+        label = f"{emoji} {name}" if emoji else name
+        current.append({
+            "text": label,
+            "callback_data": f"{mode}:{row.get('slug', '')}",
+        })
+        if len(current) == 2:
+            rows.append(current)
+            current = []
+    if current:
+        rows.append(current)
+    rows.append([{"text": "⬅️ Menu", "callback_data": "menu"}])
+    return {"inline_keyboard": rows}
+
+
+def parse_callback(data: str) -> tuple[str, str]:
+    """Split callback data 'action' or 'action:arg' into (action, arg)."""
+    data = (data or "").strip()
+    if ":" in data:
+        action, arg = data.split(":", 1)
+        return action.strip().lower(), arg.strip()
+    return data.lower(), ""
+
+
 def api_call(method: str, payload: dict | None = None) -> dict:
     """Call the Telegram Bot API through the connector helper.
 
@@ -543,10 +633,13 @@ def api_call(method: str, payload: dict | None = None) -> dict:
     return tg._call(method, payload or {})
 
 
-def send_message(chat_id: int, text: str) -> bool:
-    text = text[:MAX_MESSAGE]
+def send_message(chat_id: int, text: str,
+                 reply_markup: dict | None = None) -> bool:
+    payload: dict = {"chat_id": chat_id, "text": text[:MAX_MESSAGE]}
+    if reply_markup is not None:
+        payload["reply_markup"] = reply_markup
     try:
-        result = api_call("sendMessage", {"chat_id": chat_id, "text": text})
+        result = api_call("sendMessage", payload)
     except Exception as exc:  # noqa: BLE001 - log, never kill the loop
         log(f"[send] failed to chat {chat_id}: {type(exc).__name__}: {exc}")
         return False
@@ -554,6 +647,59 @@ def send_message(chat_id: int, text: str) -> bool:
         log(f"[send] Telegram refused send to chat {chat_id}: {result}")
         return False
     return True
+
+
+def edit_message_text(chat_id: int, message_id: int, text: str,
+                      reply_markup: dict | None = None) -> bool:
+    """Edit a message the bot sent (callback results). Returns False when
+    the edit did not go through — except 'message is not modified', which
+    means the message already shows this content, so it counts as done."""
+    payload: dict = {
+        "chat_id": chat_id,
+        "message_id": message_id,
+        "text": text[:MAX_MESSAGE],
+    }
+    if reply_markup is not None:
+        payload["reply_markup"] = reply_markup
+    try:
+        result = api_call("editMessageText", payload)
+    except Exception as exc:  # noqa: BLE001 - log, never kill the loop
+        body = ""
+        try:
+            import urllib.error
+            if isinstance(exc, urllib.error.HTTPError):
+                body = exc.read().decode("utf-8", "replace")
+        except Exception:  # noqa: BLE001 - best effort only
+            pass
+        if "message is not modified" in body:
+            return True
+        log(f"[edit] failed for chat {chat_id} msg {message_id}: "
+            f"{type(exc).__name__}: {exc}")
+        return False
+    if not result.get("ok"):
+        if "message is not modified" in str(result.get("description", "")):
+            return True
+        log(f"[edit] Telegram refused edit for chat {chat_id} "
+            f"msg {message_id}: {result}")
+        return False
+    return True
+
+
+def answer_callback(callback_query_id: str, text: str | None = None,
+                    show_alert: bool = False) -> bool:
+    """Answer a callback query so Telegram clears the loading spinner.
+    With show_alert the text pops up (used for rate-limit refusals)."""
+    payload: dict = {"callback_query_id": callback_query_id}
+    if text:
+        payload["text"] = text[:200]
+    if show_alert:
+        payload["show_alert"] = True
+    try:
+        result = api_call("answerCallbackQuery", payload)
+    except Exception as exc:  # noqa: BLE001 - log, never kill the loop
+        log(f"[callback] answer failed: {type(exc).__name__}: {exc}")
+        return False
+    return bool(result.get("ok"))
 
 
 # ---------------------------------------------------------------- updates
@@ -566,7 +712,10 @@ def handle_command(board: dict, chat_id: int, text: str) -> None:
 
     if command in ("/start", "/help"):
         log(f"[cmd] {command} from chat {chat_id}")
-        send_message(chat_id, START_TEXT if command == "/start" else HELP_TEXT)
+        if command == "/start":
+            send_message(chat_id, START_TEXT, main_menu_keyboard())
+        else:
+            send_message(chat_id, HELP_TEXT)
         return
 
     if command == "/top":
@@ -596,20 +745,97 @@ def handle_command(board: dict, chat_id: int, text: str) -> None:
     send_message(chat_id, UNKNOWN_COMMAND_TEXT)
 
 
-def handle_update(board: dict, update: dict) -> None:
+def handle_callback(board: dict, callback_query: dict) -> dict:
+    """Handle one callback_query update. Answers it (so Telegram clears
+    the loading spinner), then edits the message it came from.
+
+    Check/farm taps with a venue slug count against the same rate limit
+    as the /check and /farm commands; a refusal pops up as an alert and
+    costs no quota. Top/check/farm-picker/board/help/docs/refresh/menu
+    taps never count. Returns the board (reloaded on refresh)."""
+    data = str(callback_query.get("data") or "")
+    query_id = str(callback_query.get("id") or "")
+    message = callback_query.get("message") or {}
+    chat = message.get("chat") or {}
+    chat_id = chat.get("id")
+    message_id = message.get("message_id")
+    if not chat_id or not message_id:
+        if query_id:
+            answer_callback(query_id)
+        return board
+    action, arg = parse_callback(data)
+    log(f"[callback] {data} from chat {chat_id}")
+
+    # Rate-limited actions: check/farm with a venue slug.
+    if action in ("check", "farm") and arg:
+        refusal = check_ratelimit(chat_id)
+        if refusal is not None:
+            log(f"[ratelimit] refused callback {data} from chat {chat_id}")
+            answer_callback(query_id, refusal, show_alert=True)
+            return board
+        record_check(chat_id)
+        reply = (format_check(board, arg) if action == "check"
+                 else format_farm(board, arg))
+        answer_callback(query_id)
+        if not edit_message_text(chat_id, message_id, reply,
+                                 back_menu_keyboard()):
+            send_message(chat_id, reply, back_menu_keyboard())
+        return board
+
+    # Actions that never count against the limit.
+    if action == "top":
+        text, kb = format_top(board), back_menu_keyboard()
+    elif action == "check":
+        text, kb = "Pick a place to check:", venue_picker_keyboard(board, "check")
+    elif action == "farm":
+        text, kb = "Pick a place for its farm plan:", venue_picker_keyboard(board, "farm")
+    elif action == "board":
+        text, kb = format_board(board), back_menu_keyboard()
+    elif action == "help":
+        text, kb = HELP_TEXT, back_menu_keyboard()
+    elif action == "docs":
+        text, kb = DOCS_TEXT, back_menu_keyboard()
+    elif action == "refresh":
+        try:
+            board = load_board()
+            log(f"[callback] board refreshed: {len(board['rows'])} rows "
+                f"from {board['source']}")
+        except (OSError, ValueError) as exc:
+            log(f"[callback] refresh failed: {exc}")
+            answer_callback(query_id, "Could not reload the board — showing the old one.")
+            text, kb = START_TEXT, main_menu_keyboard()
+            edit_message_text(chat_id, message_id, text, kb)
+            return board
+        text, kb = START_TEXT, main_menu_keyboard()
+    elif action == "menu":
+        text, kb = START_TEXT, main_menu_keyboard()
+    else:
+        answer_callback(query_id, "Unknown button — try /start.")
+        return board
+    answer_callback(query_id)
+    if not edit_message_text(chat_id, message_id, text, kb):
+        send_message(chat_id, text, kb)
+    return board
+
+
+def handle_update(board: dict, update: dict) -> dict:
+    """Route one update (message or callback_query). Returns the board
+    (reloaded when a refresh tap reloads it)."""
+    if "callback_query" in update:
+        return handle_callback(board, update["callback_query"])
     message = update.get("message") or {}
     chat = message.get("chat") or {}
     chat_id = chat.get("id")
     if not chat_id:
-        return
+        return board
     text = message.get("text")
     if text is None:
         log(f"[update] non-text from chat {chat_id}")
         send_message(chat_id, NON_TEXT_TEXT)
-        return
+        return board
     text = text.strip()
     if not text:
-        return
+        return board
     if text.startswith("/"):
         handle_command(board, chat_id, text)
     else:
@@ -618,6 +844,7 @@ def handle_update(board: dict, update: dict) -> None:
             "Send a command to get started — try /top, or /check drift.\n"
             "Type /help to see everything I can do.",
         )
+    return board
 
 
 def load_offset() -> int | None:
@@ -634,14 +861,16 @@ def save_offset(offset: int) -> None:
         handle.write(str(offset))
 
 
-def poll_once(board: dict, offset: int | None) -> int | None:
+def poll_once(board: dict, offset: int | None) -> tuple[int | None, dict]:
+    """One getUpdates round. Returns (offset, board) — the board can be
+    reloaded by a refresh tap inside handle_update."""
     payload: dict = {"timeout": POLL_TIMEOUT}
     if offset is not None:
         payload["offset"] = offset
     result = api_call("getUpdates", payload)
     if not result.get("ok"):
         log(f"[poll] getUpdates not ok: {result}")
-        return offset
+        return offset, board
     for update in result.get("result") or []:
         update_id = update.get("update_id")
         if update_id is None:
@@ -652,23 +881,35 @@ def poll_once(board: dict, offset: int | None) -> int | None:
         save_offset(new_offset)
         offset = new_offset
         try:
-            handle_update(board, update)
+            board = handle_update(board, update)
         except Exception as exc:  # noqa: BLE001 - one update must not kill the bot
             log(f"[update] error on update {update_id}: {type(exc).__name__}: {exc}")
             log(traceback.format_exc(limit=3))
-    return offset
+    return offset, board
 
 
 def dry_run(board: dict) -> int:
-    """Offline demo: print what /top, /check and /farm would reply."""
+    """Offline demo: print what /top, /check and /farm would reply, plus
+    the button menu, the venue picker and the board summary."""
     print("=== /top ===")
     print(format_top(board))
+    print("\n=== /start menu ===")
+    print(json.dumps(main_menu_keyboard(), indent=2))
+    print("\n=== venue picker (check) ===")
+    kb = venue_picker_keyboard(board, "check")
+    n_buttons = sum(len(row) for row in kb["inline_keyboard"])
+    print(f"{n_buttons} buttons in {len(kb['inline_keyboard'])} rows "
+          f"(venues + back-to-menu)")
+    print("\n=== /board ===")
+    print(format_board(board))
     print("\n=== /check drift ===")
     print(format_check(board, "drift"))
     print("\n=== /farm jupiter-perps ===")
     print(format_farm(board, "jupiter-perps"))
     print("\n=== /check nosuchplace ===")
     print(format_check(board, "nosuchplace"))
+    print("\n=== /check SOL ===")
+    print(format_check(board, "SOL"))
     return 0
 
 
@@ -703,7 +944,7 @@ def main(argv=None) -> int:
     try:
         while True:
             try:
-                offset = poll_once(board, offset)
+                offset, board = poll_once(board, offset)
             except Exception as exc:  # noqa: BLE001 - poll failed, pause and continue
                 log(f"[poll] error: {type(exc).__name__}: {exc}")
                 time.sleep(POLL_ERROR_SLEEP)

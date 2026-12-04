@@ -163,6 +163,192 @@ def main() -> int:
     check("/start is plain English, no jargon",
           "perps" in botmod.START_TEXT.lower() and "FARM" not in botmod.START_TEXT)
 
+    # --- main menu keyboard ------------------------------------------
+    menu = botmod.main_menu_keyboard()
+    kb_rows = menu["inline_keyboard"]
+    check("menu has 5 rows", len(kb_rows) == 5, f"got {len(kb_rows)}")
+    check("menu row widths 1/2/2/2/1",
+          [len(r) for r in kb_rows] == [1, 2, 2, 2, 1],
+          f"got {[len(r) for r in kb_rows]}")
+    check("menu row 1 is Top Pick full width",
+          kb_rows[0][0]["text"] == "🏆 Top Pick"
+          and kb_rows[0][0]["callback_data"] == "top")
+    check("menu row 2 is Check + Farm Plan",
+          kb_rows[1][0]["callback_data"] == "check"
+          and kb_rows[1][1]["callback_data"] == "farm")
+    check("menu row 3 is Board + Help",
+          kb_rows[2][0]["callback_data"] == "board"
+          and kb_rows[2][1]["callback_data"] == "help")
+    web_btn = kb_rows[3][0]
+    check("menu row 4 Web is a URL button to pena-beta.vercel.app",
+          web_btn["text"] == "🌐 Web"
+          and web_btn.get("url") == "https://pena-beta.vercel.app/"
+          and "callback_data" not in web_btn)
+    check("menu row 4 Docs is a callback button",
+          kb_rows[3][1]["text"] == "📄 Docs"
+          and kb_rows[3][1]["callback_data"] == "docs")
+    check("menu row 5 is Refresh full width",
+          kb_rows[4][0]["text"] == "🔄 Refresh"
+          and kb_rows[4][0]["callback_data"] == "refresh")
+    all_cb = [b.get("callback_data", "") for r in kb_rows for b in r]
+    check("all callback_data <= 64 bytes",
+          all(len(c.encode("utf-8")) <= 64 for c in all_cb))
+
+    # --- venue picker -------------------------------------------------
+    picker = botmod.venue_picker_keyboard(board, "check")
+    p_rows = picker["inline_keyboard"]
+    venue_btns = [b for r in p_rows[:-1] for b in r]
+    check("picker has one button per ranked venue (fixture: 6)",
+          len(venue_btns) == 6, f"got {len(venue_btns)}")
+    check("picker venue rows are 2 columns",
+          all(len(r) == 2 for r in p_rows[:-1]))
+    check("picker callbacks are check:<slug> in board order",
+          [b["callback_data"] for b in venue_btns]
+          == [f"check:{r['slug']}" for r in board["rows"]])
+    check("picker ends with back-to-menu button",
+          p_rows[-1][0]["text"] == "⬅️ Menu"
+          and p_rows[-1][0]["callback_data"] == "menu")
+    farm_picker = botmod.venue_picker_keyboard(board, "farm")
+    farm_btns = [b for r in farm_picker["inline_keyboard"][:-1] for b in r]
+    check("farm picker callbacks are farm:<slug>",
+          all(b["callback_data"].startswith("farm:") for b in farm_btns))
+    real = botmod.load_board()
+    real_picker = botmod.venue_picker_keyboard(real, "check")
+    real_btns = [b for r in real_picker["inline_keyboard"][:-1] for b in r]
+    check("picker on the real board has 17 venue buttons",
+          len(real_btns) == 17, f"got {len(real_btns)}")
+
+    # --- board summary ------------------------------------------------
+    summary = botmod.format_board(board)
+    check("board summary lists every fixture venue",
+          all(r["name"] in summary for r in board["rows"]))
+    check("board summary says 6 places", "6 places" in summary)
+    check("board summary under Telegram limit", len(summary) <= botmod.MAX_MESSAGE)
+
+    # --- callback data parsing ----------------------------------------
+    check("parse_callback check:drift",
+          botmod.parse_callback("check:drift") == ("check", "drift"))
+    check("parse_callback farm:jupiter-perps",
+          botmod.parse_callback("farm:jupiter-perps") == ("farm", "jupiter-perps"))
+    check("parse_callback top has no arg",
+          botmod.parse_callback("top") == ("top", ""))
+    check("parse_callback menu", botmod.parse_callback("menu") == ("menu", ""))
+    check("parse_callback docs", botmod.parse_callback("docs") == ("docs", ""))
+
+    # --- SOL is the native token, not a venue -------------------------
+    sol_card = botmod.format_check(board, "SOL")
+    check("/check SOL answers native token, not a venue",
+          "native token" in sol_card and "GMX" not in sol_card)
+    check("/check solana answers native token",
+          "native token" in botmod.format_check(board, "solana"))
+    check("/farm SOL answers native token",
+          "native token" in botmod.format_farm(board, "SOL"))
+    check("find jup still works",
+          botmod.find_protocol(board, "jup")["slug"] == "jupiter-perps")
+    check("find drift still works",
+          botmod.find_protocol(board, "drift")["name"] == "Drift")
+    check("find phoenix still works",
+          botmod.find_protocol(board, "phoenix")["name"] == "Phoenix")
+    gmx_card = botmod.format_check(real, "gmx")
+    check("find gmx still works on the real board (live card)",
+          "GMX Solana" in gmx_card and "already has a token" in gmx_card)
+
+    # --- callback flow (mocked Telegram API, no network) --------------
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        botmod.RATE_LIMIT_PATH = os.path.join(tmp, "ratelimit.json")
+        calls: list[tuple[str, dict]] = []
+
+        def fake_api_call(method, payload=None):
+            calls.append((method, payload or {}))
+            return {"ok": True, "result": True}
+
+        botmod.api_call = fake_api_call
+
+        def fake_query(qid, data, chat_id=123, message_id=10):
+            return {"id": qid, "data": data,
+                    "message": {"chat": {"id": chat_id},
+                                "message_id": message_id}}
+
+        def edits():
+            return [p for m, p in calls if m == "editMessageText"]
+
+        def answers():
+            return [p for m, p in calls if m == "answerCallbackQuery"]
+
+        flow_board = board
+        flow_board = botmod.handle_callback(flow_board, fake_query("q1", "menu"))
+        check("callback menu: spinner answered",
+              answers()[-1]["callback_query_id"] == "q1")
+        check("callback menu: edits back to main menu",
+              edits()[-1]["text"] == botmod.START_TEXT
+              and edits()[-1]["reply_markup"] == botmod.main_menu_keyboard())
+
+        flow_board = botmod.handle_callback(flow_board, fake_query("q2", "top"))
+        check("callback top: edits top pick with menu button",
+              "Top pick today" in edits()[-1]["text"]
+              and edits()[-1]["reply_markup"] == botmod.back_menu_keyboard())
+
+        flow_board = botmod.handle_callback(flow_board, fake_query("q3", "check"))
+        check("callback check: edits venue picker",
+              edits()[-1]["text"] == "Pick a place to check:"
+              and len([b for r in edits()[-1]["reply_markup"]["inline_keyboard"][:-1]
+                       for b in r]) == 6)
+
+        flow_board = botmod.handle_callback(flow_board, fake_query("q4", "board"))
+        check("callback board: edits board summary",
+              "6 places" in edits()[-1]["text"])
+
+        flow_board = botmod.handle_callback(flow_board, fake_query("q5", "help"))
+        check("callback help: edits help text",
+              edits()[-1]["text"] == botmod.HELP_TEXT)
+
+        flow_board = botmod.handle_callback(flow_board, fake_query("q6", "docs"))
+        check("callback docs: coming-soon text with menu button",
+              edits()[-1]["text"] == botmod.DOCS_TEXT
+              and "still being written" in edits()[-1]["text"]
+              and edits()[-1]["reply_markup"] == botmod.back_menu_keyboard())
+
+        # Non-counted taps above must not eat quota: a check right after
+        # them is still allowed.
+        n_edits = len(edits())
+        flow_board = botmod.handle_callback(flow_board, fake_query("q7", "check:drift"))
+        check("callback check:drift allowed after free taps",
+              len(edits()) == n_edits + 1
+              and "Drift" in edits()[-1]["text"]
+              and edits()[-1]["reply_markup"] == botmod.back_menu_keyboard())
+
+        # Second check within the 60 s cooldown: refusal as an alert,
+        # no edit, no quota spent.
+        n_edits = len(edits())
+        flow_board = botmod.handle_callback(flow_board, fake_query("q8", "check:phoenix"))
+        check("callback check during cooldown: alert refusal, no edit",
+              len(edits()) == n_edits
+              and answers()[-1].get("show_alert") is True
+              and "wait" in answers()[-1].get("text", "").lower())
+
+        # Another chat is unaffected: its farm tap goes through.
+        flow_board = botmod.handle_callback(
+            flow_board, fake_query("q9", "farm:drift", chat_id=456))
+        check("callback farm:drift on another chat allowed",
+              "Farm plan: Drift" in edits()[-1]["text"])
+
+        # Refresh reloads the board (real board: 17 rows) and shows the menu.
+        flow_board = botmod.handle_callback(flow_board, fake_query("q10", "refresh"))
+        check("callback refresh: board reloaded to 17 rows",
+              len(flow_board["rows"]) == 17, f"got {len(flow_board['rows'])}")
+        check("callback refresh: edits back to main menu",
+              edits()[-1]["text"] == botmod.START_TEXT
+              and edits()[-1]["reply_markup"] == botmod.main_menu_keyboard())
+
+        # handle_update routes callback_query updates too.
+        n_calls = len(calls)
+        flow_board = botmod.handle_update(
+            flow_board, {"update_id": 99, "callback_query": fake_query("q11", "menu")})
+        check("handle_update routes callback_query",
+              len(calls) > n_calls
+              and answers()[-1]["callback_query_id"] == "q11")
+
     print()
     if failures:
         print(f"FAILED: {len(failures)} check(s): {', '.join(failures)}")

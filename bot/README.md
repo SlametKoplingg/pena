@@ -5,20 +5,43 @@ It reads a board of Solana perps protocols and answers in plain English:
 which places are worth your time, what they could be worth, and the exact
 steps to farm them.
 
-**Status: skeleton, tested offline only.** There is no bot token for this
-project yet, so the bot has never talked to Telegram. Everything below
-works without a token; going live needs one step from the user (see
-"Going live").
+**Status: live as [@penasol_bot](https://t.me/penasol_bot)** (token held by
+connector `custom.telegram-bot-pena`, never in any file). The bot answers
+`/start` with a button menu; see "Buttons" below.
 
 ## What it does
 
 | Command | Reply |
 |---|---|
-| `/start` | Short intro, plain English |
+| `/start` | Short intro + button menu |
 | `/help` | List of commands |
 | `/top` | Today's top pick: name, verdict, profit per hour, one plain reason |
 | `/check <name or slug>` | Verdict card: implied value, token odds, P25–P75 range, net + net/hour, 3–5 line plan summary, venue link |
 | `/farm <name or slug>` | Full 10-step farm plan: cost + time per step, totals, expected net |
+
+## Buttons
+
+`/start` shows a 5-row menu (all plain English):
+
+| Row | Buttons |
+|---|---|
+| 1 | 🏆 Top Pick (full width) |
+| 2 | 🔍 Check · 🌱 Farm Plan |
+| 3 | 📋 Board · ❓ Help |
+| 4 | 🌐 Web (URL button → https://pena-beta.vercel.app/) · 📄 Docs |
+| 5 | 🔄 Refresh (full width) |
+
+- Check / Farm Plan open a 2-column venue picker (all 17 ranked venues,
+  verdict emoji on each button); tapping one shows its verdict card /
+  farm plan, with a ⬅️ Menu button back to the main menu.
+- Board lists all 17 venues with verdicts. Help shows `/help`. Refresh
+  reloads `board.json` from disk and shows the menu again.
+- Docs is a placeholder for now ("Docs are still being written — check
+  back soon."): the docs are written at the end, with the video + pitch
+  deck, and the button then becomes a link to them.
+- Check/farm taps count against the same rate limit as the commands
+  (1/minute, max 50/day per chat); top/help/board/docs/refresh/menu taps
+  never count, and a refused tap costs no quota.
 
 Verdicts: **FARM** (worth doing), **MARGINAL** (only just worth it),
 **SKIP** (not worth it right now). Names work too: `/check drift`,
