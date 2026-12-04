@@ -12,9 +12,11 @@ model builder) and answers plain-English questions about it:
 
 Polling is raw getUpdates over HTTPS (long-poll 25 s), the same pattern
 proven by the agenttrueai bot (cortensor-hackathon/bot/bot.py): no
-framework, no webhook, one small file. Library choice is httpx (see
-README.md for why). The token comes ONLY from the environment variable
-TELEGRAM_BOT_TOKEN — it never appears in this repo.
+framework, no webhook, one small file. The token comes ONLY from the
+registered connector custom.telegram-bot-pena, through its helper
+(custom.telegram-bot-pena/bin/telegram.py), which swaps a surrogate for
+the real token at request time. The token never appears in this repo,
+in any file, or in the environment.
 
 Board lookup order:
   1. $BOARD_PATH (if set)
@@ -22,9 +24,9 @@ Board lookup order:
   3. bot/board.json (copy next to this file)
   4. bot/fixture-board.json (example data, so the bot works offline)
 
-Run:
-  pip install -r requirements.txt
-  TELEGRAM_BOT_TOKEN=<token from BotFather> python3 bot.py
+Run (the token is held by the registered connector, never in the
+environment):
+  python3 bot.py
 
 Smoke test (no token, no network):
   python3 bot.py --once --dry-run     # prints /top, /check, /farm from fixture
@@ -44,10 +46,11 @@ import sys
 import time
 import traceback
 
-try:
-    import httpx
-except ImportError:  # formatting + offline tests work without it
-    httpx = None  # type: ignore[assignment]
+# Token via the registered connector custom.telegram-bot-pena: the helper
+# swaps a surrogate for the real token at request time. The surrogate is
+# used raw (never URL-quoted) or Sentinel cannot match it.
+sys.path.insert(0, "/home/hatch/workspace/custom-connectors/custom.telegram-bot-pena/bin")
+import telegram as tg  # noqa: E402  (connector helper; token via surrogate)
 
 BOT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(BOT_DIR)
@@ -56,7 +59,6 @@ OFFSET_PATH = os.path.join(BOT_DIR, "offset.txt")
 RATE_LIMIT_PATH = os.path.join(BOT_DIR, "ratelimit.json")
 FIXTURE_PATH = os.path.join(BOT_DIR, "fixture-board.json")
 
-API_BASE = "https://api.telegram.org/bot"
 MAX_MESSAGE = 4000  # Telegram limit is 4096; keep a margin
 POLL_TIMEOUT = 25   # seconds (long-poll)
 POLL_ERROR_SLEEP = 5
@@ -507,30 +509,20 @@ def record_check(chat_id: int, now: float | None = None) -> None:
 
 # ---------------------------------------------------------------- Telegram API
 
-def _require_httpx():
-    if httpx is None:
-        raise RuntimeError(
-            "httpx is not installed. Run: pip install -r requirements.txt"
-        )
+def api_call(method: str, payload: dict | None = None) -> dict:
+    """Call the Telegram Bot API through the connector helper.
+
+    The helper builds the URL with the raw surrogate (never URL-quoted)
+    and the runtime swaps in the real token. Raises on HTTP errors;
+    callers already catch and log them.
+    """
+    return tg._call(method, payload or {})
 
 
-def api_call(token: str, method: str, payload: dict | None = None,
-             timeout: float = 30.0) -> dict:
-    _require_httpx()
-    url = f"{API_BASE}{token}/{method}"
-    with httpx.Client(timeout=timeout) as client:
-        resp = client.post(url, json=payload or {})
-    try:
-        return resp.json()
-    except ValueError:
-        return {"ok": False, "description": f"HTTP {resp.status_code}"}
-
-
-def send_message(token: str, chat_id: int, text: str) -> bool:
+def send_message(chat_id: int, text: str) -> bool:
     text = text[:MAX_MESSAGE]
     try:
-        result = api_call(token, "sendMessage",
-                          {"chat_id": chat_id, "text": text})
+        result = api_call("sendMessage", {"chat_id": chat_id, "text": text})
     except Exception as exc:  # noqa: BLE001 - log, never kill the loop
         log(f"[send] failed to chat {chat_id}: {type(exc).__name__}: {exc}")
         return False
@@ -542,7 +534,7 @@ def send_message(token: str, chat_id: int, text: str) -> bool:
 
 # ---------------------------------------------------------------- updates
 
-def handle_command(board: dict, token: str, chat_id: int, text: str) -> None:
+def handle_command(board: dict, chat_id: int, text: str) -> None:
     """Route one text message. Sends its own replies."""
     parts = text.split(None, 1)
     command = parts[0].lower().split("@")[0]  # strip @BotName suffix
@@ -550,37 +542,37 @@ def handle_command(board: dict, token: str, chat_id: int, text: str) -> None:
 
     if command in ("/start", "/help"):
         log(f"[cmd] {command} from chat {chat_id}")
-        send_message(token, chat_id, START_TEXT if command == "/start" else HELP_TEXT)
+        send_message(chat_id, START_TEXT if command == "/start" else HELP_TEXT)
         return
 
     if command == "/top":
         log(f"[cmd] /top from chat {chat_id}")
-        send_message(token, chat_id, format_top(board))
+        send_message(chat_id, format_top(board))
         return
 
     if command in ("/check", "/farm"):
         if not arg:
             send_message(
-                token, chat_id,
+                chat_id,
                 f"Tell me which place, for example {command} drift.",
             )
             return
         refusal = check_ratelimit(chat_id)
         if refusal is not None:
             log(f"[ratelimit] refused {command} from chat {chat_id}")
-            send_message(token, chat_id, refusal)
+            send_message(chat_id, refusal)
             return
         record_check(chat_id)
         log(f"[cmd] {command} {arg} from chat {chat_id}")
         reply = (format_check(board, arg) if command == "/check"
                  else format_farm(board, arg))
-        send_message(token, chat_id, reply)
+        send_message(chat_id, reply)
         return
 
-    send_message(token, chat_id, UNKNOWN_COMMAND_TEXT)
+    send_message(chat_id, UNKNOWN_COMMAND_TEXT)
 
 
-def handle_update(board: dict, token: str, update: dict) -> None:
+def handle_update(board: dict, update: dict) -> None:
     message = update.get("message") or {}
     chat = message.get("chat") or {}
     chat_id = chat.get("id")
@@ -589,16 +581,16 @@ def handle_update(board: dict, token: str, update: dict) -> None:
     text = message.get("text")
     if text is None:
         log(f"[update] non-text from chat {chat_id}")
-        send_message(token, chat_id, NON_TEXT_TEXT)
+        send_message(chat_id, NON_TEXT_TEXT)
         return
     text = text.strip()
     if not text:
         return
     if text.startswith("/"):
-        handle_command(board, token, chat_id, text)
+        handle_command(board, chat_id, text)
     else:
         send_message(
-            token, chat_id,
+            chat_id,
             "Send a command to get started — try /top, or /check drift.\n"
             "Type /help to see everything I can do.",
         )
@@ -618,12 +610,11 @@ def save_offset(offset: int) -> None:
         handle.write(str(offset))
 
 
-def poll_once(board: dict, token: str, offset: int | None) -> int | None:
+def poll_once(board: dict, offset: int | None) -> int | None:
     payload: dict = {"timeout": POLL_TIMEOUT}
     if offset is not None:
         payload["offset"] = offset
-    result = api_call(token, "getUpdates", payload,
-                      timeout=POLL_TIMEOUT + 10)
+    result = api_call("getUpdates", payload)
     if not result.get("ok"):
         log(f"[poll] getUpdates not ok: {result}")
         return offset
@@ -637,7 +628,7 @@ def poll_once(board: dict, token: str, offset: int | None) -> int | None:
         save_offset(new_offset)
         offset = new_offset
         try:
-            handle_update(board, token, update)
+            handle_update(board, update)
         except Exception as exc:  # noqa: BLE001 - one update must not kill the bot
             log(f"[update] error on update {update_id}: {type(exc).__name__}: {exc}")
             log(traceback.format_exc(limit=3))
@@ -680,18 +671,7 @@ def main(argv=None) -> int:
     if args.dry_run:
         return dry_run(board)
 
-    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    if not token:
-        print(
-            "TELEGRAM_BOT_TOKEN is not set.\n"
-            "Create the bot with @BotFather in Telegram, copy its token, then run:\n"
-            "  TELEGRAM_BOT_TOKEN=<token> python3 bot.py\n"
-            "To test formatting offline (no token needed): python3 test_format.py",
-            file=sys.stderr,
-        )
-        return 2
-
-    log("[start] Pena bot starting")
+    log("[start] Pena bot starting (token from connector custom.telegram-bot-pena)")
     log(f"[start] board: {board['source']} ({len(board['rows'])} rows)")
     offset = load_offset()
     log(f"[start] initial offset: {offset}")
@@ -699,7 +679,7 @@ def main(argv=None) -> int:
     try:
         while True:
             try:
-                offset = poll_once(board, token, offset)
+                offset = poll_once(board, offset)
             except Exception as exc:  # noqa: BLE001 - poll failed, pause and continue
                 log(f"[poll] error: {type(exc).__name__}: {exc}")
                 time.sleep(POLL_ERROR_SLEEP)

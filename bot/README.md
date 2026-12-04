@@ -35,17 +35,17 @@ Verdicts: **FARM** (worth doing), **MARGINAL** (only just worth it),
 - `bot.log`, `offset.txt`, `ratelimit.json` — created at runtime, not
   committed (log has no secrets)
 
-## Why raw httpx polling, not python-telegram-bot
+## Why raw polling, not python-telegram-bot
 
 The agenttrueai bot (`~/workspace/cortensor-hackathon/bot/bot.py`) proved
 this exact pattern in this environment: plain `getUpdates` long-polling,
 one small file, no framework, no webhook, no async machinery. This bot
 copies that shape (same offset-before-handling rule, same rate-limit
-state file, same reply-size cap) and swaps the custom connector helper
-for direct `httpx` calls to `api.telegram.org`, so the bot is standalone
-and needs no project-specific helper. One dependency, easy to read,
-easy to debug — a framework would add weight for commands that only
-read a local JSON file and reply with text.
+state file, same reply-size cap) and calls the API through the
+custom.telegram-bot-pena connector helper, which swaps a surrogate for
+the real token at request time — so the token never appears in any file.
+One small file, easy to read, easy to debug — a framework would add
+weight for commands that only read a local JSON file and reply with text.
 
 ## The board (data source)
 
@@ -97,20 +97,22 @@ python3 test_format.py        # formatting + lookup + rate-limit checks
 python3 bot.py --dry-run      # print sample /top, /check, /farm replies
 ```
 
-Both need nothing but Python 3.12 (stdlib only — `httpx` is imported
-lazily, only for live polling).
+Both need nothing but Python 3.12 (stdlib only — live polling goes
+through the connector helper, no extra dependency).
 
-## Run it live (needs a token)
+## Run it live (token from the connector)
+
+The token is held by the registered connector `custom.telegram-bot-pena`
+and never appears in the environment or any file. Just run:
 
 ```bash
-pip install -r requirements.txt
-TELEGRAM_BOT_TOKEN=<token from BotFather> python3 bot.py
+python3 bot.py
 ```
 
 Keep it running in the background:
 
 ```bash
-nohup env TELEGRAM_BOT_TOKEN=<token> python3 bot.py > /tmp/perps-radar-bot.log 2>&1 &
+nohup python3 bot.py > /tmp/perps-radar-bot.log 2>&1 &
 echo $!   # note the PID
 ```
 
@@ -124,9 +126,10 @@ specific board file).
 
 1. In Telegram, open **@BotFather**, send `/newbot`, follow the steps,
    and copy the token it gives.
-2. Run the bot with `TELEGRAM_BOT_TOKEN=<that token>` (command above).
-   The token lives only in the environment — never in any file here.
-3. Send `/start` to the new bot in Telegram to confirm it answers.
+2. Paste the token into the secure form for connector
+   `custom.telegram-bot-pena` (never in chat or any file).
+3. Run the bot with `python3 bot.py` (command above).
+4. Send `/start` to the new bot in Telegram to confirm it answers.
 
 No account signup, no hackathon submission, and no message is sent by
 this bot until the token exists and the bot is started.
