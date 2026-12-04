@@ -38,7 +38,7 @@ only — never in the repo). Offline checks: `python3 bot/test_format.py`
 
 ## Input
 
-`data/snapshot.json` — **real snapshot, 3 Dec 2026** (DeFiLlama + CoinGecko
+`data/snapshot.json` — **real snapshot, 4 Dec 2026** (DeFiLlama + CoinGecko
 + venue APIs): 49 Solana perps protocols, 16 on the watchlist,
 `floor_usd: 100000`. Schema as v4, extended: each protocol has v4's ten
 fields plus `venue_url`, `funding_rate_pct_8h`, `open_interest_usd`,
@@ -54,7 +54,7 @@ Zeta, Mango V3+V4) are never used as live comparators; Parcl V2/V3 and Mango
 V3/V4 share one token each and are deduped. Re-fetch before the final fit —
 market caps move per minute.
 
-## Key numbers (real snapshot, 3 Dec 2026)
+## Key numbers (real snapshot, 4 Dec 2026)
 
 | Metric | Real result |
 |---|---|
@@ -68,11 +68,11 @@ market caps move per minute.
 | Token odds Brier | **0.2182 vs base 0.2445**; held-out (LOO) **0.2412 vs base 0.2445** (20/47 launched, base rate 0.4255) |
 | Range honesty | P25–P75: **47.6% LOO / 42.9% WF** (stated 50%); P10–P90: **76.2% LOO / 71.4% WF** (stated 80%) |
 | Bootstrap | **200 refits**, seed 20261203 |
-| Verdicts | **FARM 4 / MARGINAL 13 / SKIP 0** (nets $1.78–$162.24; $0.89–$97.15/hour) — deposit sized to the venue, see "Farm sizing" below |
-| Coverage | 9/9 rankable watchlist, manifest intact; name-blind 17/17 unchanged; board checksum sha256 `96786fb7…` |
+| Verdicts | **FARM 4 / MARGINAL 13 / SKIP 0** (nets $1.79–$164.23; $0.89–$98.34/hour) — deposit sized to the venue, see "Farm sizing" below |
+| Coverage | 9/9 rankable watchlist, manifest intact; name-blind 17/17 unchanged; board checksum sha256 `d176804e…` |
 
-Board (real): Phoenix Perp $13.4M implied ($39.6M if it launches) ·
-TurboFlow Perps $7.5M · BULK $4.6M · … · Pokeliquid $3. Odds in 6 values,
+Board (real): Phoenix Perp $13.2M implied ($38.9M if it launches) ·
+TurboFlow Perps $7.7M · BULK $4.6M · … · Pokeliquid $3. Odds in 6 values,
 0.32–0.52 (age cohorts + category). Bootstrap rank ranges partly
 informative now (BULK/Bumpin 3–4, Pascal 5–9, Wasabi 5–6, Lavarage 6–7,
 TRUE DEX 7–8, Defx/Chest/Seeryx 12–14); Phoenix 1–1, TurboFlow 2–2 and the
@@ -234,8 +234,8 @@ them to the expanded set and re-run.
   0.225 — but dropping it would leave only the age cohorts to separate the
   rows, so it stays, shrunk by the prior.
 - **Top pick is one rule everywhere.** The top pick is the FARM row with the
-  highest net profit per hour — currently **Bumpin Trade ($97.15/h)**, not
-  Phoenix (rank 1 by implied value, $43.12/h). The bot's `/top` used to
+  highest net profit per hour — currently **Bumpin Trade ($98.34/h)**, not
+  Phoenix (rank 1 by implied value, $41.85/h). The bot's `/top` used to
   return rows[0] (Phoenix); it now uses the same rule as the web app. The
   UI harness computes the expected top pick from the data instead of
   asserting a hardcoded name, so it stays right after a re-fetch.
@@ -258,5 +258,7 @@ them to the expanded set and re-run.
   (0.05% of TVL, $50–$2,000 — see "Farm sizing" above); the bar is
   unchanged (T-bill + $25/h). The old flat $50–$250 tiers made FARM
   mathematically impossible on every row — that was the defect, now fixed.
-- **Snapshot is 3 Dec 2026, static.** Market caps move per minute;
-  re-fetch before the final fit and the submission.
+- **Snapshot is 4 Dec 2026, refreshed daily at 07:00 WIB** by
+  `scripts/refresh-daily.py` (TVL, mcap, fees, OI re-fetched; board rebuilt
+  and re-pushed). Market caps move per minute; the daily refresh keeps the
+  board current through the 9 Dec submission.

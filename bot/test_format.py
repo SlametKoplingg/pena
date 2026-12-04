@@ -184,9 +184,10 @@ def main() -> int:
           web_btn["text"] == "🌐 Web"
           and web_btn.get("url") == "https://pena-beta.vercel.app/"
           and "callback_data" not in web_btn)
-    check("menu row 4 Docs is a callback button",
+    check("menu row 4 Docs is a URL button to pena-beta.vercel.app/docs/",
           kb_rows[3][1]["text"] == "📄 Docs"
-          and kb_rows[3][1]["callback_data"] == "docs")
+          and kb_rows[3][1].get("url") == "https://pena-beta.vercel.app/docs/"
+          and "callback_data" not in kb_rows[3][1])
     check("menu row 5 is Refresh full width",
           kb_rows[4][0]["text"] == "🔄 Refresh"
           and kb_rows[4][0]["callback_data"] == "refresh")
@@ -304,9 +305,9 @@ def main() -> int:
               edits()[-1]["text"] == botmod.HELP_TEXT)
 
         flow_board = botmod.handle_callback(flow_board, fake_query("q6", "docs"))
-        check("callback docs: coming-soon text with menu button",
+        check("callback docs: docs URL text with menu button",
               edits()[-1]["text"] == botmod.DOCS_TEXT
-              and "still being written" in edits()[-1]["text"]
+              and "https://pena-beta.vercel.app/docs/" in edits()[-1]["text"]
               and edits()[-1]["reply_markup"] == botmod.back_menu_keyboard())
 
         # Non-counted taps above must not eat quota: a check right after

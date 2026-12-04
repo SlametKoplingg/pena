@@ -135,11 +135,12 @@ NATIVE_TOKEN_TEXT = (
 )
 
 DOCS_TEXT = (
-    "Docs are still being written — check back soon. "
-    "For now, see the web or /help."
+    "Docs: https://pena-beta.vercel.app/docs/ — the full guide to Pena, "
+    "in English. For now, see the web or /help."
 )
 
 WEB_URL = "https://pena-beta.vercel.app/"
+DOCS_URL = "https://pena-beta.vercel.app/docs/"
 
 def _is_native_token_query(query: str) -> bool:
     """True when the user asked about SOL / Solana itself (the native
@@ -568,8 +569,8 @@ def record_check(chat_id: int, now: float | None = None) -> None:
 # ---------------------------------------------------------------- Telegram API
 
 def main_menu_keyboard() -> dict:
-    """Main menu: 5 rows (1 / 2 / 2 / 2 / 1). The Web button is a URL
-    button (opens the site in the browser); the rest are callbacks."""
+    """Main menu: 5 rows (1 / 2 / 2 / 2 / 1). The Web and Docs buttons are
+    URL buttons (open the site/docs in the browser); the rest are callbacks."""
     return {"inline_keyboard": [
         [{"text": "🏆 Top Pick", "callback_data": "top"}],
         [{"text": "🔍 Check", "callback_data": "check"},
@@ -577,7 +578,7 @@ def main_menu_keyboard() -> dict:
         [{"text": "📋 Board", "callback_data": "board"},
          {"text": "❓ Help", "callback_data": "help"}],
         [{"text": "🌐 Web", "url": WEB_URL},
-         {"text": "📄 Docs", "callback_data": "docs"}],
+         {"text": "📄 Docs", "url": DOCS_URL}],
         [{"text": "🔄 Refresh", "callback_data": "refresh"}],
     ]}
 
