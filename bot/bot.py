@@ -115,6 +115,18 @@ NOT_FOUND_TEXT = (
     "Example: /check drift"
 )
 
+NATIVE_TOKEN_TEXT = (
+    "SOL is Solana's native token, not a perps venue — so there is no "
+    "farm verdict for it here. The board only ranks perps venues.\n\n"
+    "Try /top for today's best pre-token pick, or /check <venue name>, "
+    "for example /check drift."
+)
+
+def _is_native_token_query(query: str) -> bool:
+    """True when the user asked about SOL / Solana itself (the native
+    token), not about a perps venue."""
+    return (query or "").strip().lower() in ("sol", "solana")
+
 
 # ---------------------------------------------------------------- logging
 
@@ -162,11 +174,19 @@ def load_board(path: str | None = None) -> dict:
     )
 
 
+def _matchable(text: str) -> str:
+    """Name/slug with the chain word 'solana' removed, so a query can't
+    match a venue only through the chain name (e.g. 'sol' must not match
+    'GMX Solana' — SOL is the native token, not a venue)."""
+    return str(text or "").lower().replace("solana", "").strip("- ").strip()
+
+
 def find_protocol(board: dict, query: str) -> dict | None:
     """Find one row by slug or name (case-insensitive, substring match).
 
     Exact slug/name match wins; otherwise the first row whose slug or
-    name contains the query wins.
+    name contains the query wins. A match that comes only from the word
+    'solana' in the name/slug does not count.
     """
     query = (query or "").strip().lower()
     if not query:
@@ -176,7 +196,7 @@ def find_protocol(board: dict, query: str) -> dict | None:
         if query in (str(row.get("slug", "")).lower(), str(row.get("name", "")).lower()):
             return row
     for row in rows:
-        if query in str(row.get("slug", "")).lower() or query in str(row.get("name", "")).lower():
+        if query in _matchable(row.get("slug", "")) or query in _matchable(row.get("name", "")):
             return row
     return None
 
@@ -191,7 +211,7 @@ def find_live(board: dict, query: str) -> dict | None:
         if query in (str(row.get("slug", "")).lower(), str(row.get("name", "")).lower()):
             return row
     for row in rows:
-        if query in str(row.get("slug", "")).lower() or query in str(row.get("name", "")).lower():
+        if query in _matchable(row.get("slug", "")) or query in _matchable(row.get("name", "")):
             return row
     return None
 
@@ -373,6 +393,8 @@ def _short_action(step: dict) -> str:
 
 def format_check(board: dict, query: str) -> str:
     """Verdict card for one protocol."""
+    if _is_native_token_query(query):
+        return NATIVE_TOKEN_TEXT
     row = find_protocol(board, query)
     if row is None:
         live = find_live(board, query)
@@ -411,6 +433,8 @@ def format_check(board: dict, query: str) -> str:
 
 def format_farm(board: dict, query: str) -> str:
     """Full 10-step farm plan with cost + time per step and totals."""
+    if _is_native_token_query(query):
+        return NATIVE_TOKEN_TEXT
     row = find_protocol(board, query)
     if row is None:
         live = find_live(board, query)
