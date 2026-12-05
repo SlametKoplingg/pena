@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04",
-  "source": "DeFiLlama /api/protocols + CoinGecko /coins/markets, refreshed 2026-12-04 (daily refresh)",
+  "as_of": "2026-12-05",
+  "source": "DeFiLlama /api/protocols + CoinGecko /coins/markets, refreshed 2026-12-05 (daily refresh)",
   "floor_usd": 100000,
   "protocols": [
     {
@@ -10,9 +10,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 556071567.5846736,
-      "change_7d": -3.208963817512256,
-      "mcap_usd": 778565575,
+      "tvl_usd": 520370510.9419831,
+      "change_7d": -8.879953213995478,
+      "mcap_usd": 644921879,
       "listed_at": "2024-01-31",
       "gecko_id": "jupiter-exchange-solana",
       "symbol": "JUP",
@@ -31,15 +31,15 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 24212340.687188406,
-      "change_7d": 4.066210477566727,
+      "tvl_usd": 24837379.577163782,
+      "change_7d": 6.581831860605433,
       "mcap_usd": null,
       "listed_at": "2026-03-28",
       "gecko_id": null,
       "symbol": null,
       "venue_url": "https://phoenix.trade",
       "funding_rate_pct_8h": 0.1,
-      "open_interest_usd": 42147823.01,
+      "open_interest_usd": 45499564.0,
       "fees_24h_usd": 26218,
       "points_program": false,
       "token_status": "pre_token",
@@ -52,15 +52,15 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 20468832.24276613,
-      "change_7d": -5.265077313694462,
-      "mcap_usd": 89086231,
+      "tvl_usd": 19913222.376123097,
+      "change_7d": -7.7563872002538545,
+      "mcap_usd": 76026762,
       "listed_at": "2021-09-01",
       "gecko_id": "gmx",
       "symbol": "GMX",
       "venue_url": "https://gmtrade.xyz",
       "funding_rate_pct_8h": -0.1142,
-      "open_interest_usd": 151774977.54,
+      "open_interest_usd": 145632017.75,
       "fees_24h_usd": 63633,
       "points_program": false,
       "token_status": "live",
@@ -73,8 +73,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 7070563.734967441,
-      "change_7d": 5.859242708432433,
+      "tvl_usd": 7184671.523797218,
+      "change_7d": 7.524229865876194,
       "mcap_usd": null,
       "listed_at": "2026-06-08",
       "gecko_id": null,
@@ -82,7 +82,7 @@
       "venue_url": "https://www.bulk.trade/",
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 25108,
+      "fees_24h_usd": 15465,
       "points_program": false,
       "token_status": "pre_token",
       "notes": "No token found: no CoinGecko listing and DeFiLlama mcap is null."
@@ -95,8 +95,8 @@
         "Binance",
         "Solana"
       ],
-      "tvl_usd": 6688176.198561624,
-      "change_7d": -0.6856388240662881,
+      "tvl_usd": 6695394.766952464,
+      "change_7d": -1.1793781530925713,
       "mcap_usd": null,
       "listed_at": "2025-11-05",
       "gecko_id": null,
@@ -116,8 +116,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 3766095.047903995,
-      "change_7d": -1.481372993854933,
+      "tvl_usd": 3579098.166238714,
+      "change_7d": -6.281713743937701,
       "mcap_usd": null,
       "listed_at": "2025-03-19",
       "gecko_id": null,
@@ -140,9 +140,9 @@
         "Avalanche",
         "Binance"
       ],
-      "tvl_usd": 2771324.842478105,
-      "change_7d": -8.500487088394578,
-      "mcap_usd": 1051258,
+      "tvl_usd": 2614902.0869329916,
+      "change_7d": -12.687111197756252,
+      "mcap_usd": 972477,
       "listed_at": null,
       "gecko_id": "ribbon-finance",
       "symbol": "RBN",
@@ -161,8 +161,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 1656124.4206240296,
-      "change_7d": -2.910464591338453,
+      "tvl_usd": 1656702.8774460277,
+      "change_7d": -3.1236681524420504,
       "mcap_usd": null,
       "listed_at": "2026-07-29",
       "gecko_id": null,
@@ -182,8 +182,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 1029688.1567232616,
-      "change_7d": -3.558833234502373,
+      "tvl_usd": 918594.7632754182,
+      "change_7d": -14.637739788376749,
       "mcap_usd": null,
       "listed_at": "2022-01-05",
       "gecko_id": null,
@@ -191,7 +191,7 @@
       "venue_url": "https://app.katana.so",
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 12587,
+      "fees_24h_usd": 9701,
       "points_program": false,
       "token_status": "pre_token",
       "notes": "No token found: no CoinGecko listing and DeFiLlama mcap is null."
@@ -203,8 +203,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 659721.0564289995,
-      "change_7d": -9.321031460000611,
+      "tvl_usd": 640661.4824366837,
+      "change_7d": -13.833712746456797,
       "mcap_usd": null,
       "listed_at": "2026-09-07",
       "gecko_id": null,
@@ -224,9 +224,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 540205.7037483461,
-      "change_7d": -0.01475847269708197,
-      "mcap_usd": 7067545,
+      "tvl_usd": 540292.3748080113,
+      "change_7d": -0.0002627122030673945,
+      "mcap_usd": 5413041,
       "listed_at": "2024-05-16",
       "gecko_id": "drift-protocol",
       "symbol": "DRIFT",
@@ -245,8 +245,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 470380.6827871014,
-      "change_7d": -1.834601947300314,
+      "tvl_usd": 430113.93214967963,
+      "change_7d": -10.231491760128847,
       "mcap_usd": null,
       "listed_at": "2022-01-01",
       "gecko_id": null,
@@ -266,8 +266,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 344462.42519622203,
-      "change_7d": -4.386212057567207,
+      "tvl_usd": 317330.1669578117,
+      "change_7d": -13.56061319391884,
       "mcap_usd": null,
       "listed_at": "2024-11-19",
       "gecko_id": null,
@@ -292,8 +292,8 @@
         "Solana",
         "Nibiru"
       ],
-      "tvl_usd": 327002.64006285375,
-      "change_7d": -7.8292850761380635,
+      "tvl_usd": 311229.71044650924,
+      "change_7d": -10.413134532484548,
       "mcap_usd": 2385936.0772889787,
       "listed_at": "2022-10-20",
       "gecko_id": null,
@@ -317,8 +317,8 @@
         "Berachain",
         "Blast"
       ],
-      "tvl_usd": 323968.06983772456,
-      "change_7d": -7.419458304711739,
+      "tvl_usd": 306461.9086486495,
+      "change_7d": -12.325447563694837,
       "mcap_usd": null,
       "listed_at": "2023-04-26",
       "gecko_id": null,
@@ -338,9 +338,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 208232.5927780847,
-      "change_7d": -0.4329399772223326,
-      "mcap_usd": 85028,
+      "tvl_usd": 208258.04823664806,
+      "change_7d": -0.4266294220771414,
+      "mcap_usd": 85048,
       "listed_at": "2024-02-06",
       "gecko_id": "flash-trade",
       "symbol": "FAF",
@@ -359,8 +359,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 229415.3183619007,
-      "change_7d": 10.585155271363874,
+      "tvl_usd": 220632.63747065022,
+      "change_7d": -1.1228478280315386,
       "mcap_usd": null,
       "listed_at": "2026-07-02",
       "gecko_id": null,
@@ -382,8 +382,8 @@
         "Arbitrum",
         "Ethereum"
       ],
-      "tvl_usd": 190911.40884228187,
-      "change_7d": -38.061161227174814,
+      "tvl_usd": 190958.50239845316,
+      "change_7d": -38.04651172998687,
       "mcap_usd": null,
       "listed_at": "2022-09-02",
       "gecko_id": null,
@@ -403,9 +403,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 179204.50890070887,
-      "change_7d": -2.9817646724416846,
-      "mcap_usd": 15308045,
+      "tvl_usd": 163699.01090617356,
+      "change_7d": -10.535559181974946,
+      "mcap_usd": 13573821,
       "listed_at": "2022-04-26",
       "gecko_id": "dual",
       "symbol": "DUAL",
@@ -424,8 +424,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 110240.36331777184,
-      "change_7d": -0.11578510249620422,
+      "tvl_usd": 110223.8329172919,
+      "change_7d": -0.12790769715246597,
       "mcap_usd": null,
       "listed_at": "2022-03-10",
       "gecko_id": null,
@@ -445,8 +445,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 76441.47506391651,
-      "change_7d": -1.6032072332970273,
+      "tvl_usd": 76443.8544933801,
+      "change_7d": -1.5811515596021053,
       "mcap_usd": null,
       "listed_at": "2026-10-17",
       "gecko_id": null,
@@ -467,8 +467,8 @@
         "Solana",
         "Eclipse"
       ],
-      "tvl_usd": 46001.14184445628,
-      "change_7d": -0.018944619896629433,
+      "tvl_usd": 46004.0067741168,
+      "change_7d": -0.01277684073107821,
       "mcap_usd": null,
       "listed_at": "2024-09-23",
       "gecko_id": "hedgehog",
@@ -488,8 +488,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 42916.58734829712,
-      "change_7d": -0.23753891325219456,
+      "tvl_usd": 42825.11487750779,
+      "change_7d": -0.4403678967313738,
       "mcap_usd": 43433.503485128786,
       "listed_at": "2024-11-13",
       "gecko_id": "adrena",
@@ -509,8 +509,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 33182.402092989905,
-      "change_7d": -6.589758478917389,
+      "tvl_usd": 29412.79005601539,
+      "change_7d": -17.927936444976197,
       "mcap_usd": null,
       "listed_at": "2026-01-08",
       "gecko_id": null,
@@ -530,8 +530,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 28138.34884427104,
-      "change_7d": -47.179853100595324,
+      "tvl_usd": 24754.589874430694,
+      "change_7d": -53.14669231035315,
       "mcap_usd": null,
       "listed_at": "2026-10-27",
       "gecko_id": null,
@@ -551,9 +551,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 14738.78726275261,
-      "change_7d": -0.025028491045858914,
-      "mcap_usd": 35225269,
+      "tvl_usd": 14728.760065719662,
+      "change_7d": -0.09924326831797714,
+      "mcap_usd": 34620477,
       "listed_at": "2021-08-12",
       "gecko_id": "mango-markets",
       "symbol": "MNGO",
@@ -572,8 +572,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 9724.109080254508,
-      "change_7d": -78.73445238131515,
+      "tvl_usd": 9474.214420201703,
+      "change_7d": -79.70399654303687,
       "mcap_usd": 192444,
       "listed_at": "2024-06-06",
       "gecko_id": "divvy-bet",
@@ -593,9 +593,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 5359.2185869106215,
-      "change_7d": 0.011948810269160504,
-      "mcap_usd": 4023846,
+      "tvl_usd": 5358.2645607143995,
+      "change_7d": -0.005899311892648029,
+      "mcap_usd": 3752119,
       "listed_at": "2023-02-15",
       "gecko_id": "parcl",
       "symbol": "PRCL",
@@ -614,8 +614,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 3963.3725919996814,
-      "change_7d": -2.739505619181017,
+      "tvl_usd": 3622.9838607546067,
+      "change_7d": -12.270632501467006,
       "mcap_usd": 31554,
       "listed_at": "2025-10-27",
       "gecko_id": "exotic-markets",
@@ -635,8 +635,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 1103.9464326991485,
-      "change_7d": 13.289320706709589,
+      "tvl_usd": 1076.802297207345,
+      "change_7d": 5.626047330369602,
       "mcap_usd": null,
       "listed_at": "2021-12-20",
       "gecko_id": null,
@@ -656,8 +656,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 910.4482050830948,
-      "change_7d": 12.901330177488717,
+      "tvl_usd": 909.8550333814841,
+      "change_7d": 11.943908051204048,
       "mcap_usd": null,
       "listed_at": "2026-10-20",
       "gecko_id": null,
@@ -677,9 +677,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 840.6507146148209,
-      "change_7d": 0.004935056506056412,
-      "mcap_usd": 4023846,
+      "tvl_usd": 840.6456631414986,
+      "change_7d": 0.0022638749931758184,
+      "mcap_usd": 3752119,
       "listed_at": "2023-12-22",
       "gecko_id": "parcl",
       "symbol": "PRCL",
@@ -703,8 +703,8 @@
         "Binance",
         "Solana"
       ],
-      "tvl_usd": 814.9380503909374,
-      "change_7d": -6.265901218277207,
+      "tvl_usd": 797.6486631619277,
+      "change_7d": -8.686948752410501,
       "mcap_usd": null,
       "listed_at": "2024-10-23",
       "gecko_id": null,
@@ -724,8 +724,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 518.2062848816961,
-      "change_7d": -58.01585347372482,
+      "tvl_usd": 584.1850293848089,
+      "change_7d": 35.480136306040464,
       "mcap_usd": null,
       "listed_at": "2026-11-24",
       "gecko_id": null,
@@ -745,8 +745,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 99.09192564628535,
-      "change_7d": -2.567757723576719,
+      "tvl_usd": 89.05996047406386,
+      "change_7d": -13.482939934692482,
       "mcap_usd": null,
       "listed_at": "2026-06-23",
       "gecko_id": null,
@@ -766,8 +766,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 23.774364065732296,
-      "change_7d": -4.882683871091416,
+      "tvl_usd": 21.527851305327548,
+      "change_7d": -14.650064408311579,
       "mcap_usd": null,
       "listed_at": "2026-02-27",
       "gecko_id": null,
@@ -787,8 +787,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 5.632645944290673,
-      "change_7d": -3.03793650024879,
+      "tvl_usd": 5.143288864478228,
+      "change_7d": -13.819420544941849,
       "mcap_usd": null,
       "listed_at": "2024-01-05",
       "gecko_id": null,
@@ -808,8 +808,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 2.6421949021410365,
-      "change_7d": 0.011939287785494912,
+      "tvl_usd": 2.6417245494,
+      "change_7d": -0.008409624789024406,
       "mcap_usd": null,
       "listed_at": null,
       "gecko_id": null,
@@ -873,7 +873,7 @@
       ],
       "tvl_usd": 0,
       "change_7d": null,
-      "mcap_usd": 972382,
+      "mcap_usd": 825370,
       "listed_at": "2023-02-23",
       "gecko_id": "hxro",
       "symbol": "HXRO",
@@ -915,7 +915,7 @@
       ],
       "tvl_usd": null,
       "change_7d": null,
-      "mcap_usd": 35225269,
+      "mcap_usd": 34620477,
       "listed_at": "2021-08-12",
       "gecko_id": "mango-markets",
       "symbol": "MNGO",
@@ -1041,7 +1041,7 @@
       ],
       "tvl_usd": 0,
       "change_7d": null,
-      "mcap_usd": 120335,
+      "mcap_usd": 118706,
       "listed_at": "2024-06-26",
       "gecko_id": "zeta",
       "symbol": "ZEX",
