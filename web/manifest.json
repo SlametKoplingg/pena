@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08",
-  "source": "DeFiLlama /api/protocols + CoinGecko /coins/markets, refreshed 2026-12-08 (daily refresh)",
+  "as_of": "2026-12-09",
+  "source": "DeFiLlama /api/protocols + CoinGecko /coins/markets, refreshed 2026-12-09 (daily refresh)",
   "expected_watchlist": [
     "phoenix-perp",
     "bulk",
