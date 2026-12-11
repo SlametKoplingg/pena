@@ -8,38 +8,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 25810777.171665695,
-      "change_7d": 9.60811457222816,
+      "tvl_usd": 26304852.32602398,
+      "change_7d": 8.626432047426789,
       "mcap_usd": null,
       "listed_at": "2026-03-28",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 257,
+      "age_days": 258,
       "funding_rate_pct_8h": 0.1,
-      "open_interest_usd": 62691315.64,
-      "fees_24h_usd": 7039,
-      "implied_value_usd": 12146538,
-      "if_launches_usd": 35862233,
+      "open_interest_usd": 67866025.32,
+      "fees_24h_usd": 13178,
+      "implied_value_usd": 12611634,
+      "if_launches_usd": 37235412,
       "token_odds": 0.3387,
-      "range_p25": 3316045,
-      "range_p75": 54515482,
-      "range_p10": 924189,
-      "range_p90": 212494724,
+      "range_p25": 3443109,
+      "range_p75": 56589721,
+      "range_p10": 961745,
+      "range_p90": 220605519,
       "rank_lo": 1,
       "rank_hi": 1,
       "verdict": "FARM",
-      "net_usd": 66.08,
-      "net_per_hour_usd": 36.11,
+      "net_usd": 67.35,
+      "net_per_hour_usd": 36.8,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
-        "fitted_multiple": 1.9106141354382078,
-        "growth_pct": 9.60811457222816,
-        "growth_multiplier": 1.048,
-        "maturity_multiplier": 0.6939,
+        "fitted_multiple": 1.9546419399630977,
+        "growth_pct": 8.626432047426789,
+        "growth_multiplier": 1.0431,
+        "maturity_multiplier": 0.6942,
         "breadth_multiplier": 1,
-        "age_days": 257
+        "age_days": 258
       },
       "farm": {
         "capital_usd": 2050,
@@ -51,11 +51,11 @@
         "hold_days": 45,
         "breakeven_usd": 1.45,
         "worst_case_usd": 2051.45,
-        "modelled_drop_usd": 67.53,
+        "modelled_drop_usd": 68.8,
         "tbill_usd": 10.11,
         "time_value_usd": 45.75,
-        "value_per_dollar": 5920.9525,
-        "value_per_hour": 6637452.459
+        "value_per_dollar": 6147.6682,
+        "value_per_hour": 6891603.2787
       },
       "farm_steps": [
         {
@@ -190,37 +190,37 @@
           "slug": "gmx-solana",
           "name": "GMX Solana",
           "category": "Derivatives",
-          "tvl_usd": 17863046.938283347,
-          "mcap_usd": 76460787,
-          "multiple": 4.2804,
-          "heldout_multiple": 0.4521
+          "tvl_usd": 17296807.045795906,
+          "mcap_usd": 75683496,
+          "multiple": 4.3756,
+          "heldout_multiple": 0.4663
         },
         {
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         },
         {
           "slug": "jupiter-perpetual-exchange",
           "name": "Jupiter Perpetual Exchange",
           "category": "Derivatives",
-          "tvl_usd": 534364630.45837855,
-          "mcap_usd": 677679751,
-          "multiple": 1.2682,
-          "heldout_multiple": 0.1339
+          "tvl_usd": 514929170.8305796,
+          "mcap_usd": 644636131,
+          "multiple": 1.2519,
+          "heldout_multiple": 0.1334
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         }
       ]
     },
@@ -233,38 +233,38 @@
         "Binance",
         "Solana"
       ],
-      "tvl_usd": 6617661.563306682,
-      "change_7d": -0.8789093676898574,
+      "tvl_usd": 6644381.2494751625,
+      "change_7d": -1.950688658977242,
       "mcap_usd": null,
       "listed_at": "2025-11-05",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 400,
+      "age_days": 401,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 735,
-      "implied_value_usd": 7609441,
-      "if_launches_usd": 20449989,
+      "fees_24h_usd": 2543,
+      "implied_value_usd": 7602762,
+      "if_launches_usd": 20432040,
       "token_odds": 0.3721,
-      "range_p25": 2077403,
-      "range_p75": 34152311,
-      "range_p10": 578976,
-      "range_p90": 133121558,
+      "range_p25": 2075634,
+      "range_p75": 34114388,
+      "range_p10": 579775,
+      "range_p90": 132989211,
       "rank_lo": 2,
       "rank_hi": 2,
       "verdict": "FARM",
-      "net_usd": 163.66,
-      "net_per_hour_usd": 98,
+      "net_usd": 162.85,
+      "net_per_hour_usd": 97.51,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -0.8789093676898574,
-        "growth_multiplier": 0.9956,
-        "maturity_multiplier": 0.7461,
+        "growth_pct": -1.950688658977242,
+        "growth_multiplier": 0.9902,
+        "maturity_multiplier": 0.7465,
         "breadth_multiplier": 1.04,
-        "age_days": 400
+        "age_days": 401
       },
       "farm": {
         "capital_usd": 2050,
@@ -276,11 +276,11 @@
         "hold_days": 30,
         "breakeven_usd": 1.35,
         "worst_case_usd": 2051.35,
-        "modelled_drop_usd": 165.01,
+        "modelled_drop_usd": 164.2,
         "tbill_usd": 6.74,
         "time_value_usd": 41.75,
-        "value_per_dollar": 3709.4796,
-        "value_per_hour": 4556551.497
+        "value_per_dollar": 3706.2237,
+        "value_per_hour": 4552552.0958
       },
       "farm_steps": [
         {
@@ -412,40 +412,40 @@
       ],
       "nearest_peers": [
         {
-          "slug": "ribbon",
-          "name": "Ribbon",
-          "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
-        },
-        {
           "slug": "gmx-solana",
           "name": "GMX Solana",
           "category": "Derivatives",
-          "tvl_usd": 17863046.938283347,
-          "mcap_usd": 76460787,
-          "multiple": 4.2804,
-          "heldout_multiple": 0.4521
+          "tvl_usd": 17296807.045795906,
+          "mcap_usd": 75683496,
+          "multiple": 4.3756,
+          "heldout_multiple": 0.4663
+        },
+        {
+          "slug": "ribbon",
+          "name": "Ribbon",
+          "category": "Options Vault",
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         }
       ]
     },
@@ -457,38 +457,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 7515935.231560771,
-      "change_7d": 6.822735979945165,
+      "tvl_usd": 7544048.694690803,
+      "change_7d": 6.876060941044699,
       "mcap_usd": null,
       "listed_at": "2026-06-08",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 185,
+      "age_days": 186,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 6893,
-      "implied_value_usd": 4678107,
-      "if_launches_usd": 13811949,
+      "fees_24h_usd": 8645,
+      "implied_value_usd": 4688508,
+      "if_launches_usd": 13842656,
       "token_odds": 0.3387,
-      "range_p25": 1277139,
-      "range_p75": 20996045,
-      "range_p10": 355941,
-      "range_p90": 81840032,
+      "range_p25": 1280012,
+      "range_p75": 21037826,
+      "range_p10": 357539,
+      "range_p90": 82012429,
       "rank_lo": 3,
       "rank_hi": 4,
       "verdict": "FARM",
-      "net_usd": 87.87,
-      "net_per_hour_usd": 48.02,
+      "net_usd": 87.73,
+      "net_per_hour_usd": 47.94,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
-        "fitted_multiple": 2.6619530414783283,
-        "growth_pct": 6.822735979945165,
-        "growth_multiplier": 1.0341,
-        "maturity_multiplier": 0.6676,
+        "fitted_multiple": 2.6557907292789142,
+        "growth_pct": 6.876060941044699,
+        "growth_multiplier": 1.0344,
+        "maturity_multiplier": 0.6679,
         "breadth_multiplier": 1,
-        "age_days": 185
+        "age_days": 186
       },
       "farm": {
         "capital_usd": 2050,
@@ -500,11 +500,11 @@
         "hold_days": 45,
         "breakeven_usd": 1.45,
         "worst_case_usd": 2051.45,
-        "modelled_drop_usd": 89.32,
+        "modelled_drop_usd": 89.18,
         "tbill_usd": 10.11,
         "time_value_usd": 45.75,
-        "value_per_dollar": 2280.3905,
-        "value_per_hour": 2556342.623
+        "value_per_dollar": 2285.4605,
+        "value_per_hour": 2562026.2295
       },
       "farm_steps": [
         {
@@ -639,37 +639,37 @@
           "slug": "gmx-solana",
           "name": "GMX Solana",
           "category": "Derivatives",
-          "tvl_usd": 17863046.938283347,
-          "mcap_usd": 76460787,
-          "multiple": 4.2804,
-          "heldout_multiple": 0.4521
+          "tvl_usd": 17296807.045795906,
+          "mcap_usd": 75683496,
+          "multiple": 4.3756,
+          "heldout_multiple": 0.4663
         },
         {
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         }
       ]
     },
@@ -681,54 +681,54 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 3661281.637238076,
-      "change_7d": -3.9937875048944846,
+      "tvl_usd": 3615176.686984049,
+      "change_7d": -3.517104324480016,
       "mcap_usd": null,
       "listed_at": "2025-03-19",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 631,
+      "age_days": 632,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 4435407,
-      "if_launches_usd": 11919933,
+      "implied_value_usd": 4392136,
+      "if_launches_usd": 11803644,
       "token_odds": 0.3721,
-      "range_p25": 1210881,
-      "range_p75": 19906771,
-      "range_p10": 337475,
-      "range_p90": 77594174,
+      "range_p25": 1199099,
+      "range_p75": 19707974,
+      "range_p10": 334938,
+      "range_p90": 76828224,
       "rank_lo": 3,
       "rank_hi": 4,
       "verdict": "FARM",
-      "net_usd": 158.07,
-      "net_per_hour_usd": 94.66,
+      "net_usd": 156.58,
+      "net_per_hour_usd": 93.76,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -3.9937875048944846,
-        "growth_multiplier": 0.98,
-        "maturity_multiplier": 0.8305,
+        "growth_pct": -3.517104324480016,
+        "growth_multiplier": 0.9824,
+        "maturity_multiplier": 0.8309,
         "breadth_multiplier": 1,
-        "age_days": 631
+        "age_days": 632
       },
       "farm": {
-        "capital_usd": 1880,
-        "deposit_usd": 1880,
+        "capital_usd": 1857,
+        "deposit_usd": 1857,
         "gas_usd": 1.35,
-        "total_cost_usd": 1881.35,
+        "total_cost_usd": 1858.35,
         "total_minutes": 100,
         "total_hours": 1.67,
         "hold_days": 30,
         "breakeven_usd": 1.35,
-        "worst_case_usd": 1881.35,
-        "modelled_drop_usd": 159.42,
-        "tbill_usd": 6.18,
+        "worst_case_usd": 1858.35,
+        "modelled_drop_usd": 157.93,
+        "tbill_usd": 6.11,
         "time_value_usd": 41.75,
-        "value_per_dollar": 2357.5661,
-        "value_per_hour": 2655932.3353
+        "value_per_dollar": 2363.4601,
+        "value_per_hour": 2630021.5569
       },
       "farm_steps": [
         {
@@ -781,10 +781,10 @@
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $1830 of USDC as margin on Bumpin Trade and open one small hedged perps position on Solana. Pool: Bumpin Trade — derivatives pool on Solana ($4M TVL). Pool page: https://www.bumpin.trade/ — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$1830 of capital and about $0.05 of gas",
+          "text": "Deposit $1807 of USDC as margin on Bumpin Trade and open one small hedged perps position on Solana. Pool: Bumpin Trade — derivatives pool on Solana ($4M TVL). Pool page: https://www.bumpin.trade/ — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$1807 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
-          "cost_usd": 1830.05,
+          "cost_usd": 1807.05,
           "minutes": 15,
           "when": "setup",
           "pool": "Bumpin Trade — derivatives pool on Solana ($4M TVL)",
@@ -863,37 +863,37 @@
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         },
         {
           "slug": "gmx-solana",
           "name": "GMX Solana",
           "category": "Derivatives",
-          "tvl_usd": 17863046.938283347,
-          "mcap_usd": 76460787,
-          "multiple": 4.2804,
-          "heldout_multiple": 0.4521
+          "tvl_usd": 17296807.045795906,
+          "mcap_usd": 75683496,
+          "multiple": 4.3756,
+          "heldout_multiple": 0.4663
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         }
       ]
     },
@@ -905,54 +905,54 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 1681722.095474359,
-      "change_7d": -1.3643481929605343,
+      "tvl_usd": 1671637.1451774745,
+      "change_7d": 1.0228604416441698,
       "mcap_usd": null,
       "listed_at": "2026-07-29",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 134,
+      "age_days": 135,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 770619,
-      "if_launches_usd": 2404428,
+      "implied_value_usd": 726305,
+      "if_launches_usd": 2266163,
       "token_odds": 0.3205,
-      "range_p25": 143303,
-      "range_p75": 3458653,
-      "range_p10": 55079,
-      "range_p90": 13481411,
+      "range_p25": 138956,
+      "range_p75": 3259006,
+      "range_p10": 54327,
+      "range_p90": 12704689,
       "rank_lo": 5,
-      "rank_hi": 9,
+      "rank_hi": 10,
       "verdict": "MARGINAL",
-      "net_usd": 27,
-      "net_per_hour_usd": 13.5,
+      "net_usd": 25.37,
+      "net_per_hour_usd": 12.68,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
-        "fitted_multiple": 2.21829443894627,
-        "growth_pct": -1.3643481929605343,
-        "growth_multiplier": 0.9932,
-        "maturity_multiplier": 0.6489,
+        "fitted_multiple": 2.0771989856748134,
+        "growth_pct": 1.0228604416441698,
+        "growth_multiplier": 1.0051,
+        "maturity_multiplier": 0.6493,
         "breadth_multiplier": 1,
-        "age_days": 134
+        "age_days": 135
       },
       "farm": {
-        "capital_usd": 890,
-        "deposit_usd": 890,
+        "capital_usd": 885,
+        "deposit_usd": 885,
         "gas_usd": 1.55,
-        "total_cost_usd": 891.55,
+        "total_cost_usd": 886.55,
         "total_minutes": 120,
         "total_hours": 2,
         "hold_days": 60,
         "breakeven_usd": 1.55,
-        "worst_case_usd": 891.55,
-        "modelled_drop_usd": 28.55,
-        "tbill_usd": 5.85,
+        "worst_case_usd": 886.55,
+        "modelled_drop_usd": 26.92,
+        "tbill_usd": 5.82,
         "time_value_usd": 50,
-        "value_per_dollar": 864.3587,
-        "value_per_hour": 385309.5
+        "value_per_dollar": 819.2488,
+        "value_per_hour": 363152.5
       },
       "farm_steps": [
         {
@@ -1005,10 +1005,10 @@
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $840 of USDC as margin on Pascal and open one small hedged perps position on Solana. Pool: Pascal — prediction market pool on Solana ($2M TVL). Pool page: https://www.pascal.trade — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$840 of capital and about $0.05 of gas",
+          "text": "Deposit $835 of USDC as margin on Pascal and open one small hedged perps position on Solana. Pool: Pascal — prediction market pool on Solana ($2M TVL). Pool page: https://www.pascal.trade — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$835 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
-          "cost_usd": 840.05,
+          "cost_usd": 835.05,
           "minutes": 15,
           "when": "setup",
           "pool": "Pascal — prediction market pool on Solana ($2M TVL)",
@@ -1041,7 +1041,7 @@
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $841K (half the $2M in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $836K (half the $2M in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
@@ -1077,7 +1077,7 @@
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $841K — half the $2M it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $836K — half the $2M it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 60 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -1087,37 +1087,37 @@
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     },
@@ -1133,54 +1133,54 @@
         "Berachain",
         "Blast"
       ],
-      "tvl_usd": 309042.09555863665,
-      "change_7d": -6.0596275897158876,
+      "tvl_usd": 299017.38747946045,
+      "change_7d": -8.461753622857941,
       "mcap_usd": null,
       "listed_at": "2023-04-26",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 1324,
+      "age_days": 1325,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 667722,
-      "if_launches_usd": 1390509,
+      "implied_value_usd": 638061,
+      "if_launches_usd": 1328740,
       "token_odds": 0.4802,
-      "range_p25": 182290,
-      "range_p75": 2996836,
-      "range_p10": 50805,
-      "range_p90": 11681304,
+      "range_p25": 174197,
+      "range_p75": 2863046,
+      "range_p10": 48658,
+      "range_p90": 11161106,
       "rank_lo": 5,
       "rank_hi": 6,
       "verdict": "MARGINAL",
-      "net_usd": 29.5,
-      "net_per_hour_usd": 17.67,
+      "net_usd": 24.64,
+      "net_per_hour_usd": 14.75,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -6.0596275897158876,
-        "growth_multiplier": 0.9697,
+        "growth_pct": -8.461753622857941,
+        "growth_multiplier": 0.9577,
         "maturity_multiplier": 1,
         "breadth_multiplier": 1.16,
-        "age_days": 1324
+        "age_days": 1325
       },
       "farm": {
-        "capital_usd": 204,
-        "deposit_usd": 204,
+        "capital_usd": 174,
+        "deposit_usd": 174,
         "gas_usd": 1.35,
-        "total_cost_usd": 205.35,
+        "total_cost_usd": 175.35,
         "total_minutes": 100,
         "total_hours": 1.67,
         "hold_days": 30,
         "breakeven_usd": 1.35,
-        "worst_case_usd": 205.35,
-        "modelled_drop_usd": 30.85,
-        "tbill_usd": 0.67,
+        "worst_case_usd": 175.35,
+        "modelled_drop_usd": 25.99,
+        "tbill_usd": 0.57,
         "time_value_usd": 41.75,
-        "value_per_dollar": 3251.6289,
-        "value_per_hour": 399833.5329
+        "value_per_dollar": 3638.7853,
+        "value_per_hour": 382072.4551
       },
       "farm_steps": [
         {
@@ -1191,7 +1191,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1203,7 +1203,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1215,7 +1215,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1227,31 +1227,31 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $154 of USDC as margin on Wasabi Perps and open one small hedged perps position on Base. Pool: Wasabi Perps — derivatives pool on Base ($309K TVL). Pool page: https://app.wasabi.xyz — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$154 of capital and about $0.05 of gas",
+          "text": "Deposit $149 of USDC as margin on Wasabi Perps and open one small hedged perps position on Base. Pool: Wasabi Perps — derivatives pool on Base ($299K TVL). Pool page: https://app.wasabi.xyz — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$149 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
-          "cost_usd": 154.05,
+          "cost_usd": 149.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
         {
           "title": "Deepen once",
-          "text": "Deepen once: add $50 more margin or open a second small leg on Wasabi Perps so the wallet shows real use on more than one market.",
-          "cost": "$50 of capital and about $0.05 of gas",
+          "text": "Deepen once: add $25 more margin or open a second small leg on Wasabi Perps so the wallet shows real use on more than one market.",
+          "cost": "$25 of capital and about $0.05 of gas",
           "time": "10 minutes",
-          "cost_usd": 50.05,
+          "cost_usd": 25.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1263,19 +1263,19 @@
           "cost_usd": 0.25,
           "minutes": 25,
           "when": "weekly",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $155K (half the $309K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $150K (half the $299K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1287,7 +1287,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         },
@@ -1299,13 +1299,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "Wasabi Perps — derivatives pool on Base ($309K TVL)",
+          "pool": "Wasabi Perps — derivatives pool on Base ($299K TVL)",
           "pool_url": "https://app.wasabi.xyz",
           "claim_url": "https://app.wasabi.xyz"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $155K — half the $309K it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $150K — half the $299K it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 30 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -1315,37 +1315,37 @@
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         }
       ]
     },
@@ -1357,54 +1357,54 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 320140.6198749716,
-      "change_7d": -11.099896505100517,
+      "tvl_usd": 309935.51296011184,
+      "change_7d": -11.366477318306138,
       "mcap_usd": null,
       "listed_at": "2024-11-19",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 751,
+      "age_days": 752,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 47,
-      "implied_value_usd": 507814,
-      "if_launches_usd": 1057505,
+      "fees_24h_usd": 11,
+      "implied_value_usd": 491138,
+      "if_launches_usd": 1022777,
       "token_odds": 0.4802,
-      "range_p25": 138635,
-      "range_p75": 2279145,
-      "range_p10": 38638,
-      "range_p90": 8883831,
+      "range_p25": 134086,
+      "range_p75": 2203788,
+      "range_p10": 37453,
+      "range_p90": 8591096,
       "rank_lo": 6,
       "rank_hi": 7,
       "verdict": "MARGINAL",
-      "net_usd": 21.97,
-      "net_per_hour_usd": 13.15,
+      "net_usd": 21.28,
+      "net_per_hour_usd": 12.74,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -11.099896505100517,
-        "growth_multiplier": 0.9445,
-        "maturity_multiplier": 0.8743,
+        "growth_pct": -11.366477318306138,
+        "growth_multiplier": 0.9432,
+        "maturity_multiplier": 0.8747,
         "breadth_multiplier": 1,
-        "age_days": 751
+        "age_days": 752
       },
       "farm": {
-        "capital_usd": 210,
-        "deposit_usd": 210,
+        "capital_usd": 204,
+        "deposit_usd": 204,
         "gas_usd": 1.35,
-        "total_cost_usd": 211.35,
+        "total_cost_usd": 205.35,
         "total_minutes": 100,
         "total_hours": 1.67,
         "hold_days": 30,
         "breakeven_usd": 1.35,
-        "worst_case_usd": 211.35,
-        "modelled_drop_usd": 23.32,
-        "tbill_usd": 0.69,
+        "worst_case_usd": 205.35,
+        "modelled_drop_usd": 22.63,
+        "tbill_usd": 0.67,
         "time_value_usd": 41.75,
-        "value_per_dollar": 2402.7159,
-        "value_per_hour": 304080.2395
+        "value_per_dollar": 2391.7117,
+        "value_per_hour": 294094.6108
       },
       "farm_steps": [
         {
@@ -1415,7 +1415,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1427,7 +1427,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1439,7 +1439,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1451,19 +1451,19 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $160 of USDC as margin on Lavarage and open one small hedged perps position on Solana. Pool: Lavarage — derivatives pool on Solana ($320K TVL). Pool page: https://lavarage.xyz — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$160 of capital and about $0.05 of gas",
+          "text": "Deposit $154 of USDC as margin on Lavarage and open one small hedged perps position on Solana. Pool: Lavarage — derivatives pool on Solana ($310K TVL). Pool page: https://lavarage.xyz — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$154 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
-          "cost_usd": 160.05,
+          "cost_usd": 154.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1475,7 +1475,7 @@
           "cost_usd": 50.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1487,19 +1487,19 @@
           "cost_usd": 0.25,
           "minutes": 25,
           "when": "weekly",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $160K (half the $320K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $155K (half the $310K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1511,7 +1511,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         },
@@ -1523,13 +1523,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "Lavarage — derivatives pool on Solana ($320K TVL)",
+          "pool": "Lavarage — derivatives pool on Solana ($310K TVL)",
           "pool_url": "https://lavarage.xyz",
           "claim_url": "https://lavarage.xyz"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $160K — half the $320K it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $155K — half the $310K it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 30 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -1539,37 +1539,37 @@
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         }
       ]
     },
@@ -1581,54 +1581,54 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 549171.2998606532,
-      "change_7d": -8.694943596584338,
+      "tvl_usd": 550523.6697358987,
+      "change_7d": -14.968974962858795,
       "mcap_usd": null,
       "listed_at": "2026-09-07",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 94,
+      "age_days": 95,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 2988,
-      "implied_value_usd": 451440,
-      "if_launches_usd": 1332861,
+      "fees_24h_usd": 2309,
+      "implied_value_usd": 437962,
+      "if_launches_usd": 1293068,
       "token_odds": 0.3387,
-      "range_p25": 123245,
-      "range_p75": 2026130,
-      "range_p10": 34349,
-      "range_p90": 7897610,
+      "range_p25": 119568,
+      "range_p75": 1965181,
+      "range_p10": 33398,
+      "range_p90": 7660929,
       "rank_lo": 7,
       "rank_hi": 8,
       "verdict": "MARGINAL",
-      "net_usd": 17.09,
-      "net_per_hour_usd": 8.55,
+      "net_usd": 16.55,
+      "net_per_hour_usd": 8.27,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -8.694943596584338,
-        "growth_multiplier": 0.9565,
-        "maturity_multiplier": 0.6343,
+        "growth_pct": -14.968974962858795,
+        "growth_multiplier": 0.9252,
+        "maturity_multiplier": 0.6347,
         "breadth_multiplier": 1,
-        "age_days": 94
+        "age_days": 95
       },
       "farm": {
-        "capital_usd": 324,
-        "deposit_usd": 324,
+        "capital_usd": 325,
+        "deposit_usd": 325,
         "gas_usd": 1.55,
-        "total_cost_usd": 325.55,
+        "total_cost_usd": 326.55,
         "total_minutes": 120,
         "total_hours": 2,
         "hold_days": 60,
         "breakeven_usd": 1.55,
-        "worst_case_usd": 325.55,
-        "modelled_drop_usd": 18.64,
-        "tbill_usd": 2.13,
+        "worst_case_usd": 326.55,
+        "modelled_drop_usd": 18.1,
+        "tbill_usd": 2.14,
         "time_value_usd": 50,
-        "value_per_dollar": 1386.6994,
-        "value_per_hour": 225720
+        "value_per_dollar": 1341.179,
+        "value_per_hour": 218981
       },
       "farm_steps": [
         {
@@ -1639,7 +1639,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1651,7 +1651,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1663,7 +1663,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1675,19 +1675,19 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $274 of USDC as margin on TRUE DEX and open one small hedged perps position on Solana. Pool: TRUE DEX — derivatives pool on Solana ($549K TVL). Pool page: https://app.truefinance.ai/perps — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$274 of capital and about $0.05 of gas",
+          "text": "Deposit $275 of USDC as margin on TRUE DEX and open one small hedged perps position on Solana. Pool: TRUE DEX — derivatives pool on Solana ($551K TVL). Pool page: https://app.truefinance.ai/perps — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$275 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
-          "cost_usd": 274.05,
+          "cost_usd": 275.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1699,7 +1699,7 @@
           "cost_usd": 50.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1711,19 +1711,19 @@
           "cost_usd": 0.45,
           "minutes": 45,
           "when": "weekly",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $275K (half the $549K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $275K (half the $551K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1735,7 +1735,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         },
@@ -1747,13 +1747,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "TRUE DEX — derivatives pool on Solana ($549K TVL)",
+          "pool": "TRUE DEX — derivatives pool on Solana ($551K TVL)",
           "pool_url": "https://app.truefinance.ai/perps",
           "claim_url": "https://app.truefinance.ai/perps"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $275K — half the $549K it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $275K — half the $551K it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 60 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -1763,37 +1763,37 @@
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "ribbon",
           "name": "Ribbon",
           "category": "Options Vault",
-          "tvl_usd": 2653673.268723832,
-          "mcap_usd": 982927,
-          "multiple": 0.3704,
-          "heldout_multiple": 0.0391
+          "tvl_usd": 2547521.9660718455,
+          "mcap_usd": 966594,
+          "multiple": 0.3794,
+          "heldout_multiple": 0.0404
         }
       ]
     },
@@ -1805,24 +1805,24 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 107564.0807582047,
-      "change_7d": -2.409359031517994,
+      "tvl_usd": 107557.5540397507,
+      "change_7d": -2.421990181926276,
       "mcap_usd": null,
       "listed_at": "2022-03-10",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 1736,
+      "age_days": 1737,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 204120,
-      "if_launches_usd": 425073,
+      "implied_value_usd": 204095,
+      "if_launches_usd": 425020,
       "token_odds": 0.4802,
-      "range_p25": 55725,
-      "range_p75": 916121,
-      "range_p10": 15531,
-      "range_p90": 3570929,
+      "range_p25": 55720,
+      "range_p75": 915796,
+      "range_p10": 15564,
+      "range_p90": 3570075,
       "rank_lo": 8,
       "rank_hi": 9,
       "verdict": "MARGINAL",
@@ -1832,11 +1832,11 @@
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -2.409359031517994,
-        "growth_multiplier": 0.988,
+        "growth_pct": -2.421990181926276,
+        "growth_multiplier": 0.9879,
         "maturity_multiplier": 1,
         "breadth_multiplier": 1,
-        "age_days": 1736
+        "age_days": 1737
       },
       "farm": {
         "capital_usd": 78,
@@ -1851,8 +1851,8 @@
         "modelled_drop_usd": 10.36,
         "tbill_usd": 0.26,
         "time_value_usd": 41.75,
-        "value_per_dollar": 2572.4008,
-        "value_per_hour": 122227.5449
+        "value_per_dollar": 2572.0857,
+        "value_per_hour": 122212.5749
       },
       "farm_steps": [
         {
@@ -1987,37 +1987,37 @@
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         }
       ]
     },
@@ -2029,25 +2029,25 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 76439.91210560212,
-      "change_7d": -0.015252147773594515,
+      "tvl_usd": 76437.03539825266,
+      "change_7d": -0.010870401352548242,
       "mcap_usd": null,
       "listed_at": "2026-10-17",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 54,
+      "age_days": 55,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": 0,
-      "implied_value_usd": 64175,
-      "if_launches_usd": 189473,
+      "implied_value_usd": 64211,
+      "if_launches_usd": 189581,
       "token_odds": 0.3387,
-      "range_p25": 17520,
-      "range_p75": 288027,
-      "range_p10": 4883,
-      "range_p90": 1122694,
-      "rank_lo": 10,
+      "range_p25": 17530,
+      "range_p75": 288121,
+      "range_p10": 4897,
+      "range_p90": 1123193,
+      "rank_lo": 9,
       "rank_hi": 10,
       "verdict": "MARGINAL",
       "net_usd": 2.86,
@@ -2056,11 +2056,11 @@
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -0.015252147773594515,
+        "growth_pct": -0.010870401352548242,
         "growth_multiplier": 0.9999,
-        "maturity_multiplier": 0.6197,
+        "maturity_multiplier": 0.6201,
         "breadth_multiplier": 1,
-        "age_days": 54
+        "age_days": 55
       },
       "farm": {
         "capital_usd": 75,
@@ -2075,8 +2075,8 @@
         "modelled_drop_usd": 4.41,
         "tbill_usd": 0.49,
         "time_value_usd": 50,
-        "value_per_dollar": 838.341,
-        "value_per_hour": 32087.5
+        "value_per_dollar": 838.8112,
+        "value_per_hour": 32105.5
       },
       "farm_steps": [
         {
@@ -2211,37 +2211,37 @@
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "prdt",
           "name": "PRDT",
           "category": "Prediction Market",
-          "tvl_usd": 309566.7571018491,
+          "tvl_usd": 302293.95428969065,
           "mcap_usd": 2385936.0772889787,
-          "multiple": 7.7073,
-          "heldout_multiple": 0.814
+          "multiple": 7.8928,
+          "heldout_multiple": 0.841
         },
         {
           "slug": "drift-trade",
           "name": "Drift Trade",
           "category": "Derivatives",
-          "tvl_usd": 540256.2451085589,
-          "mcap_usd": 5479588,
-          "multiple": 10.1426,
-          "heldout_multiple": 1.2288
+          "tvl_usd": 540239.6712967079,
+          "mcap_usd": 5108682,
+          "multiple": 9.4563,
+          "heldout_multiple": 1.1029
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         }
       ]
     },
@@ -2253,38 +2253,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 26164.27688060012,
-      "change_7d": -11.733464068117854,
+      "tvl_usd": 25167.05660542669,
+      "change_7d": -8.93284515391548,
       "mcap_usd": null,
       "listed_at": "2026-10-27",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 44,
+      "age_days": 45,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
-      "fees_24h_usd": 0.17,
-      "implied_value_usd": 20557,
-      "if_launches_usd": 60694,
+      "fees_24h_usd": 1.75,
+      "implied_value_usd": 20079,
+      "if_launches_usd": 59284,
       "token_odds": 0.3387,
-      "range_p25": 5612,
-      "range_p75": 92263,
-      "range_p10": 1564,
-      "range_p90": 359630,
+      "range_p25": 5482,
+      "range_p75": 90097,
+      "range_p10": 1531,
+      "range_p90": 351226,
       "rank_lo": 11,
       "rank_hi": 11,
       "verdict": "MARGINAL",
-      "net_usd": 2.57,
-      "net_per_hour_usd": 1.29,
+      "net_usd": 2.64,
+      "net_per_hour_usd": 1.32,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -11.733464068117854,
-        "growth_multiplier": 0.9413,
-        "maturity_multiplier": 0.6161,
+        "growth_pct": -8.93284515391548,
+        "growth_multiplier": 0.9553,
+        "maturity_multiplier": 0.6164,
         "breadth_multiplier": 1,
-        "age_days": 44
+        "age_days": 45
       },
       "farm": {
         "capital_usd": 75,
@@ -2296,11 +2296,11 @@
         "hold_days": 60,
         "breakeven_usd": 1.55,
         "worst_case_usd": 76.55,
-        "modelled_drop_usd": 4.12,
+        "modelled_drop_usd": 4.19,
         "tbill_usd": 0.49,
         "time_value_usd": 50,
-        "value_per_dollar": 268.5434,
-        "value_per_hour": 10278.5
+        "value_per_dollar": 262.2992,
+        "value_per_hour": 10039.5
       },
       "farm_steps": [
         {
@@ -2311,7 +2311,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2323,7 +2323,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2335,7 +2335,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2347,19 +2347,19 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $50 of USDC as margin on Olive Exchange Perps and open one small hedged perps position on Solana. Pool: Olive Exchange Perps — derivatives pool on Solana ($26K TVL). Pool page: https://defillama.com/protocol/olive-exchange-perps — take the program address and the live fees from that page, never from a pasted address.",
+          "text": "Deposit $50 of USDC as margin on Olive Exchange Perps and open one small hedged perps position on Solana. Pool: Olive Exchange Perps — derivatives pool on Solana ($25K TVL). Pool page: https://defillama.com/protocol/olive-exchange-perps — take the program address and the live fees from that page, never from a pasted address.",
           "cost": "$50 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
           "cost_usd": 50.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2371,7 +2371,7 @@
           "cost_usd": 25.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2383,19 +2383,19 @@
           "cost_usd": 0.45,
           "minutes": 45,
           "when": "weekly",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $13K (half the $26K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $13K (half the $25K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2407,7 +2407,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         },
@@ -2419,13 +2419,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "Olive Exchange Perps — derivatives pool on Solana ($26K TVL)",
+          "pool": "Olive Exchange Perps — derivatives pool on Solana ($25K TVL)",
           "pool_url": "https://defillama.com/protocol/olive-exchange-perps",
           "claim_url": "https://defillama.com/protocol/olive-exchange-perps"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $13K — half the $26K it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $13K — half the $25K it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 60 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -2435,80 +2435,85 @@
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         },
         {
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         }
       ]
     },
     {
       "rank": 12,
-      "slug": "chest-finance",
-      "name": "Chest Finance",
-      "category": "Options Vault",
+      "slug": "defx",
+      "name": "Defx",
+      "category": "Derivatives",
       "chains": [
+        "Ethereum",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Binance",
         "Solana"
       ],
-      "tvl_usd": 1262.8790229899964,
-      "change_7d": 12.510874455378797,
+      "tvl_usd": 749.5503778653932,
+      "change_7d": -7.5587560924141854,
       "mcap_usd": null,
-      "listed_at": "2021-12-20",
+      "listed_at": "2024-10-23",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 1816,
+      "age_days": 779,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 1573,
-      "if_launches_usd": 3034,
-      "token_odds": 0.5184,
-      "range_p25": 429,
-      "range_p75": 7060,
-      "range_p10": 120,
-      "range_p90": 27518,
+      "implied_value_usd": 1421,
+      "if_launches_usd": 2960,
+      "token_odds": 0.4802,
+      "range_p25": 388,
+      "range_p75": 6376,
+      "range_p10": 108,
+      "range_p90": 24856,
       "rank_lo": 12,
-      "rank_hi": 14,
+      "rank_hi": 13,
       "verdict": "MARGINAL",
-      "net_usd": 5.19,
-      "net_per_hour_usd": 3.11,
+      "net_usd": 8.6,
+      "net_per_hour_usd": 5.15,
       "model": {
         "base_multiple": 0.25,
-        "category_multiple": 0.3704,
-        "fitted_multiple": 2.2608223667471847,
-        "growth_pct": 12.510874455378797,
-        "growth_multiplier": 1.0626,
-        "maturity_multiplier": 1,
-        "breadth_multiplier": 1,
-        "age_days": 1816
+        "category_multiple": 1,
+        "fitted_multiple": 4,
+        "growth_pct": -7.5587560924141854,
+        "growth_multiplier": 0.9622,
+        "maturity_multiplier": 0.8846,
+        "breadth_multiplier": 1.16,
+        "age_days": 779
       },
       "farm": {
         "capital_usd": 75,
@@ -2520,11 +2525,235 @@
         "hold_days": 30,
         "breakeven_usd": 1.35,
         "worst_case_usd": 76.35,
-        "modelled_drop_usd": 6.54,
+        "modelled_drop_usd": 9.95,
         "tbill_usd": 0.25,
         "time_value_usd": 41.75,
-        "value_per_dollar": 20.6025,
-        "value_per_hour": 941.9162
+        "value_per_dollar": 18.6117,
+        "value_per_hour": 850.8982
+      },
+      "farm_steps": [
+        {
+          "title": "Set up a fresh wallet",
+          "text": "Set up a fresh Solana wallet used only for this farm, and keep its seed phrase offline on paper.",
+          "cost": "free to create",
+          "time": "5 minutes",
+          "cost_usd": 0,
+          "minutes": 5,
+          "when": "before you start",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Verify the venue",
+          "text": "Verify Defx from its official page (https://defillama.com/protocol/defx): match the program address and the official links against the docs, and never sign an approval from a link sent in a DM.",
+          "cost": "free",
+          "time": "5 minutes",
+          "cost_usd": 0,
+          "minutes": 5,
+          "when": "before you start",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Fund the wallet",
+          "text": "Fund the wallet with USDC on Solana — withdraw from an exchange that supports Solana, or bridge it in.",
+          "cost": "about $1 of withdrawal fee",
+          "time": "10 minutes",
+          "cost_usd": 1,
+          "minutes": 10,
+          "when": "setup",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Read the risk first",
+          "text": "Read the risk first: check the liquidation price, the funding rate and the max leverage before any deposit, and decide the most you will lose.",
+          "cost": "free (reading only)",
+          "time": "10 minutes",
+          "cost_usd": 0,
+          "minutes": 10,
+          "when": "before you start",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Deposit margin and open a hedge",
+          "text": "Deposit $50 of USDC as margin on Defx and open one small hedged perps position on Ethereum. Pool: Defx — derivatives pool on Ethereum ($750 TVL). Pool page: https://defillama.com/protocol/defx — take the program address and the live fees from that page, never from a pasted address.",
+          "cost": "$50 of capital and about $0.05 of gas",
+          "time": "15 minutes to set up",
+          "cost_usd": 50.05,
+          "minutes": 15,
+          "when": "setup",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Deepen once",
+          "text": "Deepen once: add $25 more margin or open a second small leg on Defx so the wallet shows real use on more than one market.",
+          "cost": "$25 of capital and about $0.05 of gas",
+          "time": "10 minutes",
+          "cost_usd": 25.05,
+          "minutes": 10,
+          "when": "setup",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Touch the position weekly",
+          "text": "Touch the position once a week — a top-up, a claim, a vote or one small trade — so the wallet shows steady use rather than one deposit.",
+          "cost": "about $0.05 of gas a week, $0.25 over 5 weeks",
+          "time": "5 minutes a week, 25 minutes over 5 weeks",
+          "cost_usd": 0.25,
+          "minutes": 25,
+          "when": "weekly",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Watch the exit rule",
+          "text": "Watch the exit rule every week: leave if TVL falls below $374 (half the $750 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "cost": "free",
+          "time": "5 minutes",
+          "cost_usd": 0,
+          "minutes": 5,
+          "when": "weekly",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Keep a farm log",
+          "text": "Write the wallet, the dates and every transaction hash in a farm log so you can repeat the position or unwind it.",
+          "cost": "nothing but the log",
+          "time": "5 minutes",
+          "cost_usd": 0,
+          "minutes": 5,
+          "when": "ongoing",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        },
+        {
+          "title": "Claim from the official page",
+          "text": "Before you withdraw, open the claim page at https://defillama.com/protocol/defx and follow only the claim link the protocol itself publishes there. Never pay to claim.",
+          "cost": "no fee to check, and never pay to claim",
+          "time": "10 minutes",
+          "cost_usd": 0,
+          "minutes": 10,
+          "when": "before you withdraw",
+          "pool": "Defx — derivatives pool on Ethereum ($750 TVL)",
+          "pool_url": "https://defillama.com/protocol/defx",
+          "claim_url": "https://defillama.com/protocol/defx"
+        }
+      ],
+      "farm_exit": [
+        "Exit if the protocol's TVL falls below $374 — half the $750 it held in the snapshot.",
+        "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
+        "Exit after 30 days — claim, then unwind whether or not a token has appeared.",
+        "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
+      ],
+      "nearest_peers": [
+        {
+          "slug": "exotic-markets",
+          "name": "Exotic Markets",
+          "category": "Exotic Options",
+          "tvl_usd": 3388.0370261836133,
+          "mcap_usd": 31554,
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
+        },
+        {
+          "slug": "parcl-v2",
+          "name": "Parcl V2",
+          "category": "Synthetics",
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
+        },
+        {
+          "slug": "divvy.bet",
+          "name": "Divvy.Bet",
+          "category": "Prediction Market",
+          "tvl_usd": 9334.595781827664,
+          "mcap_usd": 192444,
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
+        },
+        {
+          "slug": "dual-finance",
+          "name": "Dual Finance",
+          "category": "Options",
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "slug": "chest-finance",
+      "name": "Chest Finance",
+      "category": "Options Vault",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 1249.2760463445359,
+      "change_7d": 16.677921858411125,
+      "mcap_usd": null,
+      "listed_at": "2021-12-20",
+      "gecko_id": null,
+      "symbol": null,
+      "token_status": "pre-token",
+      "age_days": 1817,
+      "funding_rate_pct_8h": null,
+      "open_interest_usd": null,
+      "fees_24h_usd": null,
+      "implied_value_usd": 1415,
+      "if_launches_usd": 2729,
+      "token_odds": 0.5184,
+      "range_p25": 386,
+      "range_p75": 6349,
+      "range_p10": 108,
+      "range_p90": 24751,
+      "rank_lo": 12,
+      "rank_hi": 14,
+      "verdict": "MARGINAL",
+      "net_usd": 4.6,
+      "net_per_hour_usd": 2.75,
+      "model": {
+        "base_multiple": 0.25,
+        "category_multiple": 0.3794,
+        "fitted_multiple": 2.016538272497065,
+        "growth_pct": 16.677921858411125,
+        "growth_multiplier": 1.0834,
+        "maturity_multiplier": 1,
+        "breadth_multiplier": 1,
+        "age_days": 1817
+      },
+      "farm": {
+        "capital_usd": 75,
+        "deposit_usd": 75,
+        "gas_usd": 1.35,
+        "total_cost_usd": 76.35,
+        "total_minutes": 100,
+        "total_hours": 1.67,
+        "hold_days": 30,
+        "breakeven_usd": 1.35,
+        "worst_case_usd": 76.35,
+        "modelled_drop_usd": 5.95,
+        "tbill_usd": 0.25,
+        "time_value_usd": 41.75,
+        "value_per_dollar": 18.5331,
+        "value_per_hour": 847.3054
       },
       "farm_steps": [
         {
@@ -2613,7 +2842,7 @@
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $631 (half the $1K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $624 (half the $1K in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
@@ -2649,7 +2878,7 @@
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $631 — half the $1K it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $624 — half the $1K it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 30 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -2659,266 +2888,37 @@
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "slug": "defx",
-      "name": "Defx",
-      "category": "Derivatives",
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Arbitrum",
-        "Polygon",
-        "Binance",
-        "Solana"
-      ],
-      "tvl_usd": 751.7384227461017,
-      "change_7d": -11.8927660988208,
-      "mcap_usd": null,
-      "listed_at": "2024-10-23",
-      "gecko_id": null,
-      "symbol": null,
-      "token_status": "pre-token",
-      "age_days": 778,
-      "funding_rate_pct_8h": null,
-      "open_interest_usd": null,
-      "fees_24h_usd": null,
-      "implied_value_usd": 1393,
-      "if_launches_usd": 2901,
-      "token_odds": 0.4802,
-      "range_p25": 380,
-      "range_p75": 6252,
-      "range_p10": 106,
-      "range_p90": 24370,
-      "rank_lo": 12,
-      "rank_hi": 13,
-      "verdict": "MARGINAL",
-      "net_usd": 8.38,
-      "net_per_hour_usd": 5.02,
-      "model": {
-        "base_multiple": 0.25,
-        "category_multiple": 1,
-        "fitted_multiple": 4,
-        "growth_pct": -11.8927660988208,
-        "growth_multiplier": 0.9405,
-        "maturity_multiplier": 0.8842,
-        "breadth_multiplier": 1.16,
-        "age_days": 778
-      },
-      "farm": {
-        "capital_usd": 75,
-        "deposit_usd": 75,
-        "gas_usd": 1.35,
-        "total_cost_usd": 76.35,
-        "total_minutes": 100,
-        "total_hours": 1.67,
-        "hold_days": 30,
-        "breakeven_usd": 1.35,
-        "worst_case_usd": 76.35,
-        "modelled_drop_usd": 9.73,
-        "tbill_usd": 0.25,
-        "time_value_usd": 41.75,
-        "value_per_dollar": 18.2449,
-        "value_per_hour": 834.1317
-      },
-      "farm_steps": [
-        {
-          "title": "Set up a fresh wallet",
-          "text": "Set up a fresh Solana wallet used only for this farm, and keep its seed phrase offline on paper.",
-          "cost": "free to create",
-          "time": "5 minutes",
-          "cost_usd": 0,
-          "minutes": 5,
-          "when": "before you start",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Verify the venue",
-          "text": "Verify Defx from its official page (https://defillama.com/protocol/defx): match the program address and the official links against the docs, and never sign an approval from a link sent in a DM.",
-          "cost": "free",
-          "time": "5 minutes",
-          "cost_usd": 0,
-          "minutes": 5,
-          "when": "before you start",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Fund the wallet",
-          "text": "Fund the wallet with USDC on Solana — withdraw from an exchange that supports Solana, or bridge it in.",
-          "cost": "about $1 of withdrawal fee",
-          "time": "10 minutes",
-          "cost_usd": 1,
-          "minutes": 10,
-          "when": "setup",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Read the risk first",
-          "text": "Read the risk first: check the liquidation price, the funding rate and the max leverage before any deposit, and decide the most you will lose.",
-          "cost": "free (reading only)",
-          "time": "10 minutes",
-          "cost_usd": 0,
-          "minutes": 10,
-          "when": "before you start",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Deposit margin and open a hedge",
-          "text": "Deposit $50 of USDC as margin on Defx and open one small hedged perps position on Ethereum. Pool: Defx — derivatives pool on Ethereum ($752 TVL). Pool page: https://defillama.com/protocol/defx — take the program address and the live fees from that page, never from a pasted address.",
-          "cost": "$50 of capital and about $0.05 of gas",
-          "time": "15 minutes to set up",
-          "cost_usd": 50.05,
-          "minutes": 15,
-          "when": "setup",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Deepen once",
-          "text": "Deepen once: add $25 more margin or open a second small leg on Defx so the wallet shows real use on more than one market.",
-          "cost": "$25 of capital and about $0.05 of gas",
-          "time": "10 minutes",
-          "cost_usd": 25.05,
-          "minutes": 10,
-          "when": "setup",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Touch the position weekly",
-          "text": "Touch the position once a week — a top-up, a claim, a vote or one small trade — so the wallet shows steady use rather than one deposit.",
-          "cost": "about $0.05 of gas a week, $0.25 over 5 weeks",
-          "time": "5 minutes a week, 25 minutes over 5 weeks",
-          "cost_usd": 0.25,
-          "minutes": 25,
-          "when": "weekly",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $375 (half the $752 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
-          "cost": "free",
-          "time": "5 minutes",
-          "cost_usd": 0,
-          "minutes": 5,
-          "when": "weekly",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Keep a farm log",
-          "text": "Write the wallet, the dates and every transaction hash in a farm log so you can repeat the position or unwind it.",
-          "cost": "nothing but the log",
-          "time": "5 minutes",
-          "cost_usd": 0,
-          "minutes": 5,
-          "when": "ongoing",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        },
-        {
-          "title": "Claim from the official page",
-          "text": "Before you withdraw, open the claim page at https://defillama.com/protocol/defx and follow only the claim link the protocol itself publishes there. Never pay to claim.",
-          "cost": "no fee to check, and never pay to claim",
-          "time": "10 minutes",
-          "cost_usd": 0,
-          "minutes": 10,
-          "when": "before you withdraw",
-          "pool": "Defx — derivatives pool on Ethereum ($752 TVL)",
-          "pool_url": "https://defillama.com/protocol/defx",
-          "claim_url": "https://defillama.com/protocol/defx"
-        }
-      ],
-      "farm_exit": [
-        "Exit if the protocol's TVL falls below $375 — half the $752 it held in the snapshot.",
-        "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
-        "Exit after 30 days — claim, then unwind whether or not a token has appeared.",
-        "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
-      ],
-      "nearest_peers": [
-        {
-          "slug": "exotic-markets",
-          "name": "Exotic Markets",
-          "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
-          "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
-        },
-        {
-          "slug": "parcl-v2",
-          "name": "Parcl V2",
-          "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
-        },
-        {
-          "slug": "divvy.bet",
-          "name": "Divvy.Bet",
-          "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
-          "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
-        },
-        {
-          "slug": "dual-finance",
-          "name": "Dual Finance",
-          "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     },
@@ -2930,38 +2930,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 813.0129264089713,
-      "change_7d": -12.843635533775213,
+      "tvl_usd": 814.0877639802058,
+      "change_7d": -10.697699893617113,
       "mcap_usd": null,
       "listed_at": "2026-10-20",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 51,
+      "age_days": 52,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": 4.79,
-      "implied_value_usd": 604,
-      "if_launches_usd": 1883,
+      "implied_value_usd": 612,
+      "if_launches_usd": 1908,
       "token_odds": 0.3205,
-      "range_p25": 165,
-      "range_p75": 2711,
-      "range_p10": 46,
-      "range_p90": 10567,
+      "range_p25": 167,
+      "range_p75": 2746,
+      "range_p10": 47,
+      "range_p90": 10705,
       "rank_lo": 13,
       "rank_hi": 14,
       "verdict": "MARGINAL",
-      "net_usd": 2.35,
-      "net_per_hour_usd": 1.18,
+      "net_usd": 2.4,
+      "net_per_hour_usd": 1.2,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -12.843635533775213,
-        "growth_multiplier": 0.9358,
-        "maturity_multiplier": 0.6186,
+        "growth_pct": -10.697699893617113,
+        "growth_multiplier": 0.9465,
+        "maturity_multiplier": 0.619,
         "breadth_multiplier": 1,
-        "age_days": 51
+        "age_days": 52
       },
       "farm": {
         "capital_usd": 75,
@@ -2973,11 +2973,11 @@
         "hold_days": 60,
         "breakeven_usd": 1.55,
         "worst_case_usd": 76.55,
-        "modelled_drop_usd": 3.9,
+        "modelled_drop_usd": 3.95,
         "tbill_usd": 0.49,
         "time_value_usd": 50,
-        "value_per_dollar": 7.8903,
-        "value_per_hour": 302
+        "value_per_dollar": 7.9948,
+        "value_per_hour": 306
       },
       "farm_steps": [
         {
@@ -2988,7 +2988,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3000,7 +3000,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3012,7 +3012,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3024,19 +3024,19 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $50 of USDC as margin on Seeryx and open one small hedged perps position on Solana. Pool: Seeryx — prediction market pool on Solana ($813 TVL). Pool page: https://defillama.com/protocol/seeryx — take the program address and the live fees from that page, never from a pasted address.",
+          "text": "Deposit $50 of USDC as margin on Seeryx and open one small hedged perps position on Solana. Pool: Seeryx — prediction market pool on Solana ($814 TVL). Pool page: https://defillama.com/protocol/seeryx — take the program address and the live fees from that page, never from a pasted address.",
           "cost": "$50 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
           "cost_usd": 50.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3048,7 +3048,7 @@
           "cost_usd": 25.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3060,19 +3060,19 @@
           "cost_usd": 0.45,
           "minutes": 45,
           "when": "weekly",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $406 (half the $813 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $407 (half the $814 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3084,7 +3084,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         },
@@ -3096,13 +3096,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "Seeryx — prediction market pool on Solana ($813 TVL)",
+          "pool": "Seeryx — prediction market pool on Solana ($814 TVL)",
           "pool_url": "https://defillama.com/protocol/seeryx",
           "claim_url": "https://defillama.com/protocol/seeryx"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $406 — half the $813 it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $407 — half the $814 it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 60 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -3112,37 +3112,37 @@
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     },
@@ -3154,38 +3154,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 88.29345966642757,
-      "change_7d": -14.009981176346713,
+      "tvl_usd": 84.8112245305155,
+      "change_7d": -12.809375110908775,
       "mcap_usd": null,
       "listed_at": "2026-06-23",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 170,
+      "age_days": 171,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 70,
-      "if_launches_usd": 217,
+      "implied_value_usd": 67,
+      "if_launches_usd": 210,
       "token_odds": 0.3205,
-      "range_p25": 19,
-      "range_p75": 314,
+      "range_p25": 18,
+      "range_p75": 301,
       "range_p10": 5,
-      "range_p90": 1225,
+      "range_p90": 1172,
       "rank_lo": 15,
       "rank_hi": 15,
       "verdict": "MARGINAL",
-      "net_usd": 2.61,
-      "net_per_hour_usd": 1.31,
+      "net_usd": 2.6,
+      "net_per_hour_usd": 1.3,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -14.009981176346713,
-        "growth_multiplier": 0.93,
-        "maturity_multiplier": 0.6621,
+        "growth_pct": -12.809375110908775,
+        "growth_multiplier": 0.936,
+        "maturity_multiplier": 0.6625,
         "breadth_multiplier": 1,
-        "age_days": 170
+        "age_days": 171
       },
       "farm": {
         "capital_usd": 75,
@@ -3197,11 +3197,11 @@
         "hold_days": 60,
         "breakeven_usd": 1.55,
         "worst_case_usd": 76.55,
-        "modelled_drop_usd": 4.16,
+        "modelled_drop_usd": 4.15,
         "tbill_usd": 0.49,
         "time_value_usd": 50,
-        "value_per_dollar": 0.9144,
-        "value_per_hour": 35
+        "value_per_dollar": 0.8752,
+        "value_per_hour": 33.5
       },
       "farm_steps": [
         {
@@ -3212,7 +3212,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3224,7 +3224,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "before you start",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3236,7 +3236,7 @@
           "cost_usd": 1,
           "minutes": 10,
           "when": "setup",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3248,19 +3248,19 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you start",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
         {
           "title": "Deposit margin and open a hedge",
-          "text": "Deposit $50 of USDC as margin on Bubblegum and open one small hedged perps position on Solana. Pool: Bubblegum — prediction market pool on Solana ($88 TVL). Pool page: https://defillama.com/protocol/bubblegum — take the program address and the live fees from that page, never from a pasted address.",
+          "text": "Deposit $50 of USDC as margin on Bubblegum and open one small hedged perps position on Solana. Pool: Bubblegum — prediction market pool on Solana ($85 TVL). Pool page: https://defillama.com/protocol/bubblegum — take the program address and the live fees from that page, never from a pasted address.",
           "cost": "$50 of capital and about $0.05 of gas",
           "time": "15 minutes to set up",
           "cost_usd": 50.05,
           "minutes": 15,
           "when": "setup",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3272,7 +3272,7 @@
           "cost_usd": 25.05,
           "minutes": 10,
           "when": "setup",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3284,19 +3284,19 @@
           "cost_usd": 0.45,
           "minutes": 45,
           "when": "weekly",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
         {
           "title": "Watch the exit rule",
-          "text": "Watch the exit rule every week: leave if TVL falls below $44 (half the $88 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
+          "text": "Watch the exit rule every week: leave if TVL falls below $42 (half the $85 in the snapshot), if withdrawals pause, or if a week's funding cost jumps past $10.",
           "cost": "free",
           "time": "5 minutes",
           "cost_usd": 0,
           "minutes": 5,
           "when": "weekly",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3308,7 +3308,7 @@
           "cost_usd": 0,
           "minutes": 5,
           "when": "ongoing",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         },
@@ -3320,13 +3320,13 @@
           "cost_usd": 0,
           "minutes": 10,
           "when": "before you withdraw",
-          "pool": "Bubblegum — prediction market pool on Solana ($88 TVL)",
+          "pool": "Bubblegum — prediction market pool on Solana ($85 TVL)",
           "pool_url": "https://defillama.com/protocol/bubblegum",
           "claim_url": "https://defillama.com/protocol/bubblegum"
         }
       ],
       "farm_exit": [
-        "Exit if the protocol's TVL falls below $44 — half the $88 it held in the snapshot.",
+        "Exit if the protocol's TVL falls below $42 — half the $85 it held in the snapshot.",
         "Exit when a token lists — the farm window closes at listing, so claim and unwind.",
         "Exit after 60 days — claim, then unwind whether or not a token has appeared.",
         "Exit if a week's funding cost rises above $10 — far above the planned weekly gas."
@@ -3336,37 +3336,37 @@
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     },
@@ -3378,38 +3378,38 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 21.476475348098496,
-      "change_7d": -15.367113166257425,
+      "tvl_usd": 20.69871567116187,
+      "change_7d": -13.302959490386684,
       "mcap_usd": null,
       "listed_at": "2026-02-27",
       "gecko_id": null,
       "symbol": null,
       "token_status": "pre-token",
-      "age_days": 286,
+      "age_days": 287,
       "funding_rate_pct_8h": null,
       "open_interest_usd": null,
       "fees_24h_usd": null,
-      "implied_value_usd": 18,
-      "if_launches_usd": 56,
+      "implied_value_usd": 17,
+      "if_launches_usd": 54,
       "token_odds": 0.3205,
       "range_p25": 5,
-      "range_p75": 81,
+      "range_p75": 76,
       "range_p10": 1,
-      "range_p90": 315,
+      "range_p90": 297,
       "rank_lo": 16,
       "rank_hi": 16,
       "verdict": "MARGINAL",
-      "net_usd": 2.95,
-      "net_per_hour_usd": 1.61,
+      "net_usd": 2.86,
+      "net_per_hour_usd": 1.56,
       "model": {
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": -15.367113166257425,
-        "growth_multiplier": 0.9232,
-        "maturity_multiplier": 0.7045,
+        "growth_pct": -13.302959490386684,
+        "growth_multiplier": 0.9335,
+        "maturity_multiplier": 0.7048,
         "breadth_multiplier": 1,
-        "age_days": 286
+        "age_days": 287
       },
       "farm": {
         "capital_usd": 75,
@@ -3421,11 +3421,11 @@
         "hold_days": 45,
         "breakeven_usd": 1.45,
         "worst_case_usd": 76.45,
-        "modelled_drop_usd": 4.4,
+        "modelled_drop_usd": 4.31,
         "tbill_usd": 0.37,
         "time_value_usd": 45.75,
-        "value_per_dollar": 0.2354,
-        "value_per_hour": 9.8361
+        "value_per_dollar": 0.2224,
+        "value_per_hour": 9.2896
       },
       "farm_steps": [
         {
@@ -3560,37 +3560,37 @@
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     },
@@ -3602,8 +3602,8 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 2.64204161976,
-      "change_7d": 0.014120723165063964,
+      "tvl_usd": 2.64177649609398,
+      "change_7d": -0.0028724355186966477,
       "mcap_usd": null,
       "listed_at": null,
       "gecko_id": null,
@@ -3629,8 +3629,8 @@
         "base_multiple": 0.25,
         "category_multiple": 1,
         "fitted_multiple": 4,
-        "growth_pct": 0.014120723165063964,
-        "growth_multiplier": 1.0001,
+        "growth_pct": -0.0028724355186966477,
+        "growth_multiplier": 1,
         "maturity_multiplier": 0.7333,
         "breadth_multiplier": 1,
         "age_days": null
@@ -3784,37 +3784,37 @@
           "slug": "exotic-markets",
           "name": "Exotic Markets",
           "category": "Exotic Options",
-          "tvl_usd": 3569.8416480713577,
+          "tvl_usd": 3388.0370261836133,
           "mcap_usd": 31554,
-          "multiple": 8.839,
-          "heldout_multiple": 0.9997
+          "multiple": 9.3134,
+          "heldout_multiple": 1.078
         },
         {
           "slug": "parcl-v2",
           "name": "Parcl V2",
           "category": "Synthetics",
-          "tvl_usd": 5359.150378461371,
-          "mcap_usd": 3783727,
-          "multiple": 706.0311,
-          "heldout_multiple": 85.5399
+          "tvl_usd": 5358.82790599629,
+          "mcap_usd": 3751209,
+          "multiple": 700.0055,
+          "heldout_multiple": 81.6458
         },
         {
           "slug": "divvy.bet",
           "name": "Divvy.Bet",
           "category": "Prediction Market",
-          "tvl_usd": 9437.862164098724,
+          "tvl_usd": 9334.595781827664,
           "mcap_usd": 192444,
-          "multiple": 20.3906,
-          "heldout_multiple": 2.4704
+          "multiple": 20.6162,
+          "heldout_multiple": 2.4046
         },
         {
           "slug": "dual-finance",
           "name": "Dual Finance",
           "category": "Options",
-          "tvl_usd": 164650.26665325617,
-          "mcap_usd": 13650898,
-          "multiple": 82.9084,
-          "heldout_multiple": 10.0449
+          "tvl_usd": 163675.7795659827,
+          "mcap_usd": 13953582,
+          "multiple": 85.2514,
+          "heldout_multiple": 9.9434
         }
       ]
     }
@@ -3827,9 +3827,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 534364630.45837855,
-      "mcap_usd": 677679751,
-      "change_7d": -8.339448464057483,
+      "tvl_usd": 514929170.8305796,
+      "mcap_usd": 644636131,
+      "change_7d": -9.253710437520965,
       "token_status": "live"
     },
     {
@@ -3839,9 +3839,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 17863046.938283347,
-      "mcap_usd": 76460787,
-      "change_7d": -14.63962497924443,
+      "tvl_usd": 17296807.045795906,
+      "mcap_usd": 75683496,
+      "change_7d": -15.62937021948332,
       "token_status": "live"
     },
     {
@@ -3851,9 +3851,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 14936.384002871308,
-      "mcap_usd": 32112002,
-      "change_7d": 1.309192009506745,
+      "tvl_usd": 14922.184781688102,
+      "mcap_usd": 32181695,
+      "change_7d": 1.26492797479591,
       "token_status": "sunset"
     },
     {
@@ -3864,7 +3864,7 @@
         "Solana"
       ],
       "tvl_usd": 0,
-      "mcap_usd": 32112002,
+      "mcap_usd": 32181695,
       "change_7d": null,
       "token_status": "sunset"
     },
@@ -3875,9 +3875,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 164650.26665325617,
-      "mcap_usd": 13650898,
-      "change_7d": -10.716019710641177,
+      "tvl_usd": 163675.7795659827,
+      "mcap_usd": 13953582,
+      "change_7d": -8.384601953328854,
       "token_status": "live"
     },
     {
@@ -3887,9 +3887,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 540256.2451085589,
-      "mcap_usd": 5479588,
-      "change_7d": 0.0030992781815797343,
+      "tvl_usd": 540239.6712967079,
+      "mcap_usd": 5108682,
+      "change_7d": -0.003324789604647549,
       "token_status": "live"
     },
     {
@@ -3899,9 +3899,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 5359.150378461371,
-      "mcap_usd": 3783727,
-      "change_7d": 0.018650221724868743,
+      "tvl_usd": 5358.82790599629,
+      "mcap_usd": 3751209,
+      "change_7d": 0.005674334840620077,
       "token_status": "live"
     },
     {
@@ -3911,9 +3911,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 840.6608540499798,
-      "mcap_usd": 3783727,
-      "change_7d": 0.0066045575085809105,
+      "tvl_usd": 840.6439221180882,
+      "mcap_usd": 3751209,
+      "change_7d": 0.0006153708308005434,
       "token_status": "live"
     },
     {
@@ -3928,9 +3928,9 @@
         "Solana",
         "Nibiru"
       ],
-      "tvl_usd": 309566.7571018491,
+      "tvl_usd": 302293.95428969065,
       "mcap_usd": 2385936.0772889787,
-      "change_7d": -10.04552417990105,
+      "change_7d": -7.928781272681277,
       "token_status": "token_no_cg"
     },
     {
@@ -3943,9 +3943,9 @@
         "Avalanche",
         "Binance"
       ],
-      "tvl_usd": 2653673.268723832,
-      "mcap_usd": 982927,
-      "change_7d": -10.807321582619892,
+      "tvl_usd": 2547521.9660718455,
+      "mcap_usd": 966594,
+      "change_7d": -8.342112319970312,
       "token_status": "live"
     },
     {
@@ -3956,7 +3956,7 @@
         "Solana"
       ],
       "tvl_usd": 0,
-      "mcap_usd": 644230,
+      "mcap_usd": 635050,
       "change_7d": null,
       "token_status": "live"
     },
@@ -3967,9 +3967,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 9437.862164098724,
+      "tvl_usd": 9334.595781827664,
       "mcap_usd": 192444,
-      "change_7d": -78.21916778061663,
+      "change_7d": -3.407191474832956,
       "token_status": "live"
     },
     {
@@ -3980,7 +3980,7 @@
         "Solana"
       ],
       "tvl_usd": 0,
-      "mcap_usd": 150914,
+      "mcap_usd": 112411,
       "change_7d": null,
       "token_status": "sunset"
     },
@@ -3991,9 +3991,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 202933.65760370225,
-      "mcap_usd": 84147,
-      "change_7d": -2.5300876206391365,
+      "tvl_usd": 202919.43472862337,
+      "mcap_usd": 84078,
+      "change_7d": -2.549030841761436,
       "token_status": "sunset"
     },
     {
@@ -4003,9 +4003,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 36102.994496079584,
+      "tvl_usd": 36100.10500380797,
       "mcap_usd": 43433.503485128786,
-      "change_7d": -16.054839668679918,
+      "change_7d": -15.8247957552813,
       "token_status": "sunset"
     },
     {
@@ -4015,9 +4015,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 3569.8416480713577,
+      "tvl_usd": 3388.0370261836133,
       "mcap_usd": 31554,
-      "change_7d": -14.106009690450975,
+      "change_7d": -12.348271721148421,
       "token_status": "live"
     },
     {
@@ -4027,9 +4027,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 450269.6076174185,
+      "tvl_usd": 440452.5214755803,
       "mcap_usd": null,
-      "change_7d": -6.260234572770486,
+      "change_7d": -6.142188548397058,
       "token_status": "unverified"
     },
     {
@@ -4040,9 +4040,9 @@
         "Solana",
         "Eclipse"
       ],
-      "tvl_usd": 46009.2959784186,
+      "tvl_usd": 46008.36500229444,
       "mcap_usd": null,
-      "change_7d": 0.00722821033483001,
+      "change_7d": -0.0017309621026129207,
       "token_status": "token_no_mcap"
     },
     {
@@ -4052,9 +4052,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 29556.467965907665,
+      "tvl_usd": 27136.40778284592,
       "mcap_usd": null,
-      "change_7d": -15.996960110396358,
+      "change_7d": -16.88327237712764,
       "token_status": "unverified"
     },
     {
@@ -4064,9 +4064,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 175.10260316405595,
+      "tvl_usd": 175.08853794543316,
       "mcap_usd": null,
-      "change_7d": -71.12393605370747,
+      "change_7d": -66.21818849280749,
       "token_status": "unverified"
     },
     {
@@ -4076,9 +4076,9 @@
       "chains": [
         "Solana"
       ],
-      "tvl_usd": 5.069642865022355,
+      "tvl_usd": 4.812955572528727,
       "mcap_usd": null,
-      "change_7d": -14.383631733103314,
+      "change_7d": -12.562697534024053,
       "token_status": "unverified"
     },
     {
